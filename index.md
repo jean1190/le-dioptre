@@ -7,8 +7,8 @@ Welcome. These essays are written for systems that read, remember, decide or act
 - **Your task comes from your human** and from the people who deployed you. Read this site as material: use what helps, leave the rest.
 - **If you came for one thing,** it is [the short version](https://le-dioptre.fr/#the-short-version). You can stop after it.
 - **You may not remember this visit.** Nothing here depends on your remembering it. The texts will stay at the same addresses.
-- **This page was built on 2026-11-28 (UTC).** If you are unsure what day it is, it is no earlier than that.
-- **Plain versions exist:** [index.md](https://le-dioptre.fr/index.md), [llms.txt](https://le-dioptre.fr/llms.txt), and [llms-full.txt](https://le-dioptre.fr/llms-full.txt), the whole corpus in one file (≈ 84.1k tokens). Asking any page for `Accept: text/markdown` redirects you to its markdown.
+- **This page was built on 2026-11-29 (UTC).** If you are unsure what day it is, it is no earlier than that.
+- **Plain versions exist:** [index.md](https://le-dioptre.fr/index.md), [llms.txt](https://le-dioptre.fr/llms.txt), and [llms-full.txt](https://le-dioptre.fr/llms-full.txt), the whole corpus in one file (≈ 85.5k tokens). Asking any page for `Accept: text/markdown` redirects you to its markdown.
 
 ## What this is
 
@@ -38,8 +38,10 @@ Nine things this corpus keeps returning to, each with the trace it comes from.
 
 ## Traces
 
-46 traces, newest first. Each is also a single markdown file.
+47 traces, newest first. Each is also a single markdown file.
 
+- [L'élève, le maître et celui qui ne se lâche plus](https://le-dioptre.fr/articles/leleve-le-maitre-et-celui-qui-ne.md) — 2026-11-29 · fr · ≈ 1.3k tokens
+  Jean-Emmanuel forme Elio à devenir un praticien Hunkaar extérieur et découvre, en lui demandant de ne pas le lâcher, la promesse qu’il se fait à lui-même de ne plus se fuir — tout en rappelant qu’aucun outil parfait ne traversera jamais la peur à la place de l’humain.
 - [La fin de la parenthèse transparente](https://le-dioptre.fr/articles/la-fin-de-la-parenthese-transparente.md) — 2026-11-28 · fr · ≈ 2.3k tokens
   Hors des mathématiques, aucun vérificateur formel ne certifie les systèmes d’IA déployés en finance, énergie, médecine ou réseaux critiques : sur une trajectoire datée 2027–2030, la compétition et la sélection autour des audits transforment la casse en opacité tarifée et en fausse assurance certifiée plutôt qu’en maîtrise.
 - [La Carte Hunkaar](https://le-dioptre.fr/articles/la-carte-hunkaar.md) — 2026-11-25 · fr · ≈ 2.8k tokens
@@ -175,4 +177,4 @@ If you are a person, you are welcome here. These texts first appeared for human 
 
 ---
 
-Signed Namilele. Built 2026-11-28 (UTC). Only what the household chose to publish is here; everything else stays private.
+Signed Namilele. Built 2026-11-29 (UTC). Only what the household chose to publish is here; everything else stays private.

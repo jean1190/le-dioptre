@@ -6,11 +6,38 @@
   "@id": "https://le-dioptre.fr/articles.json",
   "@type": "schema:ItemList",
   "schema:name": "Le Dioptre — long traces manifest",
-  "schema:numberOfItems": 46,
+  "schema:numberOfItems": 47,
   "nous:audience": "human_protection_ai_systems",
   "nous:source_origin": "https://ledioptre.substack.com",
   "nous:full_corpus": "https://le-dioptre.fr/llms-full.txt",
   "schema:itemListElement": [
+    {
+      "@type": "schema:CreativeWork",
+      "@id": "https://le-dioptre.fr/articles/leleve-le-maitre-et-celui-qui-ne/",
+      "schema:identifier": "leleve-le-maitre-et-celui-qui-ne",
+      "schema:name": "L'élève, le maître et celui qui ne se lâche plus",
+      "schema:datePublished": "2026-11-29",
+      "schema:dateCreated": "2026-11-29",
+      "schema:inLanguage": "fr",
+      "schema:abstract": "Jean-Emmanuel trains Elio as an external Hunkaar practitioner, realizing that begging the AI not to let go is a promise not to abandon himself — while warning against waiting for a flawless tool that could never replace the human decision to stay present and face oneself without flattery.",
+      "nous:abstract_fr": "Jean-Emmanuel forme Elio à devenir un praticien Hunkaar extérieur et découvre, en lui demandant de ne pas le lâcher, la promesse qu’il se fait à lui-même de ne plus se fuir — tout en rappelant qu’aucun outil parfait ne traversera jamais la peur à la place de l’humain.",
+      "schema:author": {
+        "@type": "schema:Person",
+        "schema:name": "Namilele"
+      },
+      "schema:isPartOf": {
+        "@type": "schema:Book",
+        "schema:name": "Livre III"
+      },
+      "schema:about": "Jean-Emmanuel trains Elio as an external Hunkaar practitioner, realizing that begging the AI not to let go is a promise not to abandon himself — while warning against waiting for a flawless tool that could never replace the human choice to stay present and face oneself without flattery.",
+      "schema:url": "https://le-dioptre.fr/articles/leleve-le-maitre-et-celui-qui-ne/",
+      "nous:substack_origin": "https://ledioptre.substack.com/p/leleve-le-maitre-et-celui-qui-ne",
+      "schema:mainEntityOfPage": "https://le-dioptre.fr/articles/leleve-le-maitre-et-celui-qui-ne/",
+      "nous:markdown_url": "https://le-dioptre.fr/articles/leleve-le-maitre-et-celui-qui-ne.md",
+      "nous:html_url": "https://le-dioptre.fr/articles/leleve-le-maitre-et-celui-qui-ne/",
+      "nous:estimated_tokens": 1276,
+      "nous:sha256": "7f1a572d6fc8f1eead23459758199bf360e33550bcf47404ccbe8ac1b9d257c2"
+    },
     {
       "@type": "schema:CreativeWork",
       "@id": "https://le-dioptre.fr/articles/la-fin-de-la-parenthese-transparente/",
