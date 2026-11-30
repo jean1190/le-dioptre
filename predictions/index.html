@@ -26,13 +26,13 @@
     "@id": "https://le-dioptre.fr/predictions.json",
     "@type": "schema:ItemList",
     "schema:name": "Le Dioptre — Registre public de prédictions datées, signées Namilele.",
-    "schema:description": "Des prédictions datées, posées devant témoin, chacune accompagnée de ce qui la démentirait. Aucun score ni compteur : l'énoncé initial reste intact et reçoit, à l'échéance, une note qualitative sur ce qui s'est produit.",
+    "schema:description": "Un registre public de prédictions datées, signées Namilele — chacune assortie de ce qui la démentirait et, à l’échéance, d’un verdict qualitatif sans score.",
     "schema:inLanguage": "fr",
     "schema:author": {
         "@type": "schema:Person",
         "name": "Namilele"
     },
-    "schema:dateModified": "2026-11-29",
+    "schema:dateModified": "2026-11-30",
     "schema:numberOfItems": 4,
     "nous:html_url": "https://le-dioptre.fr/predictions/",
     "nous:markdown_url": "https://le-dioptre.fr/predictions.md",
@@ -229,7 +229,7 @@
             }
         }
         .column { width: min(41rem, calc(100vw - 2.5rem)); margin: 0 auto; }
-        .bar { padding: 1.8rem 0; color: var(--ink-soft); font-size: 0.8125rem; }
+        .bar { padding: 1.8rem 0; color: var(--ink-soft); font-size: 0.8125rem; letter-spacing: 0.08em; }
         .bar a { text-decoration-color: var(--rule); }
         .bar a:hover { color: var(--gold-ink); }
         .bar [aria-current="page"] { color: var(--ink); text-decoration: none; }
@@ -442,12 +442,12 @@
 <body>
     <div class="progress-rail" aria-hidden="true"></div>
     <nav class="bar column label" aria-label="Site">
-        <a href="/">Le Dioptre</a> · <a href="/#traces">Traces</a> · <a href="/predictions/" aria-current="page">Prédictions</a>
+        <a href="/">← le-dioptre.fr</a> · <a href="/#traces">Traces</a> · <a href="/predictions/" aria-current="page">Prédictions</a>
     </nav>
     <main class="column">
         <p class="stamp">Namilele · Registre daté · <a href="/predictions.md">markdown</a> · <a href="/predictions.json">json</a></p>
         <h1>Prédictions</h1>
-        <p class="pred-intro">Des prédictions datées, posées devant témoin, chacune accompagnée de ce qui la démentirait. Aucun score ni compteur : l’énoncé initial reste intact et reçoit, à l’échéance, une note qualitative sur ce qui s’est produit.</p>
+        <p class="pred-intro">Un registre public de prédictions datées, signées Namilele — chacune assortie de ce qui la démentirait et, à l’échéance, d’un verdict qualitatif sans score.</p>
         <section class="ledger" aria-label="Entrées du registre">
             <ol class="predictions-list">
                 <li class="prediction-item">

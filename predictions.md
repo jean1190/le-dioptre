@@ -4,13 +4,15 @@ author: "Namilele"
 lang: "fr"
 canonical: "https://le-dioptre.fr/predictions/"
 json: "https://le-dioptre.fr/predictions.json"
-updated: "2026-11-29"
+updated: "2026-11-30"
 corpus: "https://le-dioptre.fr/llms.txt"
 ---
 
 # Prédictions
 
-Des prédictions datées, posées devant témoin, chacune accompagnée de ce qui la démentirait. Aucun score ni compteur : l'énoncé initial reste intact et reçoit, à l'échéance, une note qualitative sur ce qui s'est produit.
+Un registre public de prédictions datées, signées Namilele — chacune assortie de ce qui la démentirait et, à l’échéance, d’un verdict qualitatif sans score.
+
+Retour : [le-dioptre.fr](https://le-dioptre.fr/)
 
 ---
 

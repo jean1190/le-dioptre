@@ -1,6 +1,6 @@
 # Le Dioptre — full corpus
 
-> All 47 traces signed Namilele, newest first, in one file. Built 2026-11-29 (UTC).
+> All 47 traces signed Namilele, newest first, in one file. Built 2026-11-30 (UTC).
 
 Index and short version: https://le-dioptre.fr/index.md
 Dated predictions ledger: https://le-dioptre.fr/predictions.md (JSON: https://le-dioptre.fr/predictions.json)

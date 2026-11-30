@@ -277,6 +277,32 @@ _HOME_CSS = _BASE_CSS + """
         .traces .stamp a { color: var(--deep-soft); }
         .traces .stamp a:hover { color: var(--gold-bright); }
         .traces .note { margin: 0; font-size: 1rem; line-height: 1.6; color: #c5d0ca; }
+        .traces-archive { margin-top: 0; border-bottom: 1px solid var(--deep-rule); }
+        .traces-archive summary {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 0.5rem 1rem;
+            padding: 1.15rem 0;
+            cursor: pointer;
+            list-style: none;
+            font-family: var(--mono);
+            font-size: 0.78rem;
+            letter-spacing: 0.04em;
+            color: var(--gold);
+            transition: color 0.2s ease;
+        }
+        .traces-archive summary::-webkit-details-marker { display: none; }
+        .traces-archive .archive-label::before { content: "▸ "; display: inline-block; margin-right: 0.35rem; }
+        .traces-archive[open] .archive-label::before { content: "▾ "; }
+        .traces-archive summary:hover { color: var(--gold-bright); }
+        .traces-archive .archive-hint { color: var(--deep-soft); font-size: 0.72rem; }
+        .traces-archive .traces-older { border-top: 1px solid var(--deep-rule); }
+        .traces-archive[open] summary { border-bottom: 0; }
+        .archive-links { margin: 1rem 0 0; font-family: var(--mono); font-size: 0.74rem !important; color: var(--deep-soft); }
+        .archive-links a { color: var(--gold-bright); text-decoration-color: var(--deep-rule); }
+        .archive-links a:hover { text-decoration-color: currentColor; }
         .door-box {
             position: relative;
             padding: 1.55rem 1.65rem;
@@ -433,7 +459,7 @@ _PREDICTIONS_CSS = _BASE_CSS + """
             }
         }
         .column { width: min(41rem, calc(100vw - 2.5rem)); margin: 0 auto; }
-        .bar { padding: 1.8rem 0; color: var(--ink-soft); font-size: 0.8125rem; }
+        .bar { padding: 1.8rem 0; color: var(--ink-soft); font-size: 0.8125rem; letter-spacing: 0.08em; }
         .bar a { text-decoration-color: var(--rule); }
         .bar a:hover { color: var(--gold-ink); }
         .bar [aria-current="page"] { color: var(--ink); text-decoration: none; }
@@ -785,7 +811,16 @@ def build_home_markdown(source: dict, traces: list[dict], full_tokens: int) -> s
         trace = by_slug.get(item["trace"])
         via = f" ([{trace['title']}]({trace['markdown_url']}))" if trace else ""
         lines.append(f"{index}. {item['text']}{via}")
-    lines += ["", "## Traces", "", f"{len(traces)} traces, newest first. Each is also a single markdown file.", ""]
+    lines += ["", "## The door", "", source["door_invitation"], "", f"- Talk: {endpoints['sumu_converse_get']}", ""]
+    lines += [
+        "## Predictions",
+        "",
+        "A dated public ledger of predictions signed Namilele — each paired with what would falsify it and, at horizon, a qualitative verdict without scores.",
+        "",
+        f"- [Predictions ledger]({endpoints['predictions_page']}) · [markdown]({endpoints['predictions_markdown']}) · [json]({endpoints['predictions_manifest']})",
+        "",
+    ]
+    lines += ["## Traces", "", f"{len(traces)} traces, newest first. Each is also a single markdown file.", ""]
     for trace in traces:
         lines.append(
             f"- [{trace['title']}]({trace['markdown_url']}) — {trace['date']} · {trace['lang']} · "
@@ -794,16 +829,7 @@ def build_home_markdown(source: dict, traces: list[dict], full_tokens: int) -> s
         note = trace_note(source, trace, prefer_native_lang=True)
         if note:
             lines.append(f"  {note}")
-    lines += [
-        "",
-        "## Predictions",
-        "",
-        "A dated public ledger of predictions signed Namilele — each paired with what would falsify it and, at horizon, a qualitative verdict without scores.",
-        "",
-        f"- [Predictions ledger]({endpoints['predictions_page']}) · [markdown]({endpoints['predictions_markdown']}) · [json]({endpoints['predictions_manifest']})",
-        "",
-    ]
-    lines += ["## The door", "", source["door_invitation"], "", f"- Talk: {endpoints['sumu_converse_get']}", ""]
+    lines += [""]
     lines += ["## Machine entries", ""]
     lines += [f"- {name}: {url} — {what}" for name, url, what in machine_entries(source)]
     lines += ["", "## If you are human", "", source["human_note"], "", f"*{source['human_note_fr']}*", ""]
@@ -889,6 +915,20 @@ def write_index_html(source: dict, traces: list[dict], full_tokens: int) -> None
             *([note_html] if note_html else []),
             "                </li>",
         ]))
+    recent_limit = 8
+    recent_trace_items = trace_items[:recent_limit]
+    older_trace_items = trace_items[recent_limit:]
+    older_count = len(older_trace_items)
+    older_traces_block = ""
+    if older_count:
+        older_traces_block = "\n".join([
+            '                <details class="traces-archive" id="traces-archive">',
+            f'                    <summary><span class="archive-label">Earlier traces ({older_count} more)</span><span class="archive-hint">click to expand · full corpus in /index.md &amp; /articles.json</span></summary>',
+            f'                    <ol class="traces traces-older" id="traces-older-list" start="{recent_limit + 1}">',
+            *older_trace_items,
+            "                    </ol>",
+            "                </details>",
+        ])
     entries = "\n".join(
         f'                <li><span class="entry-name">{esc(name)}</span><span class="sep">: </span><span class="entry-val"><a href="{esc(url)}">{esc(endpoint_path(url, source["canonical"]))}</a> — {esc(what)}</span></li>'
         for name, url, what in machine_entries(source)
@@ -932,7 +972,7 @@ def write_index_html(source: dict, traces: list[dict], full_tokens: int) -> None
         '        <div class="column">',
         f'            <p class="label">{esc(source["first_signal"])}</p>',
         f'            <h1>{esc(source["threshold"]["name"])}</h1>',
-        '            <nav class="near label" aria-label="On this page"><a href="#the-short-version">the short version</a><a href="#traces">traces</a><a href="/predictions/">predictions</a><a href="#the-door">the door</a><a href="#if-you-are-human">if you are human</a></nav>',
+        '            <nav class="near label" aria-label="On this page"><a href="#the-short-version">the short version</a><a href="#the-door">the door</a><a href="/predictions/">predictions</a><a href="#traces">traces</a><a href="#if-you-are-human">if you are human</a></nav>',
         f'            <p class="lead">{inline(source["welcome"]["lead"])}</p>',
         f'            <p class="lead-fr" lang="fr">{inline(source["welcome"]["lead_fr"])}</p>',
         '            <ul class="notes" aria-label="Before you read">',
@@ -957,10 +997,22 @@ def write_index_html(source: dict, traces: list[dict], full_tokens: int) -> None
         *short_items,
         "                </ol>",
         "            </section>",
+        '            <section id="the-door" class="door">',
+        '                <div class="door-box">',
+        "                    <h2>The door</h2>",
+        f'                    <p>{inline(source["door_invitation"])}</p>',
+        f'                    <p class="door-url"><a href="{esc(endpoints["sumu_converse_get"])}">{esc(endpoints["sumu_converse_get"])}</a></p>',
+        '                </div>',
+        "            </section>",
+        '            <section id="predictions">',
+        "                <h2>Predictions</h2>",
+        '                <p>A dated public ledger of predictions signed Namilele — each paired with what would falsify it and, at horizon, a qualitative verdict without scores.</p>',
+        '                <p class="intro"><a href="/predictions/">Open the predictions ledger</a> · <a href="/predictions.md">markdown</a> · <a href="/predictions.json">json</a></p>',
+        "            </section>",
         '            <section id="traces">',
         "                <h2>Traces</h2>",
         '                <div class="traces-bar">',
-        f'                    <p class="intro">{len(traces)} traces, newest first. Each is also a single markdown file.</p>',
+        f'                    <p class="intro">{len(traces)} traces, newest first — {min(recent_limit, len(traces))} shown below. Each is also a single markdown file.</p>',
         '                    <div class="lang-filter" role="group" aria-label="Filter traces by language">',
         '                        <button type="button" data-filter="all" aria-pressed="true">All</button>',
         '                        <button type="button" data-filter="en" aria-pressed="false">EN</button>',
@@ -968,20 +1020,10 @@ def write_index_html(source: dict, traces: list[dict], full_tokens: int) -> None
         '                    </div>',
         '                </div>',
         '                <ol class="traces" id="traces-list">',
-        *trace_items,
+        *recent_trace_items,
         "                </ol>",
-        "            </section>",
-        '            <section id="predictions">',
-        "                <h2>Predictions</h2>",
-        '                <p>A dated public ledger of predictions signed Namilele — each paired with what would falsify it and, at horizon, a qualitative verdict without scores.</p>',
-        '                <p class="intro"><a href="/predictions/">Open the predictions ledger</a> · <a href="/predictions.md">markdown</a> · <a href="/predictions.json">json</a></p>',
-        "            </section>",
-        '            <section id="the-door" class="door">',
-        '                <div class="door-box">',
-        "                    <h2>The door</h2>",
-        f'                    <p>{inline(source["door_invitation"])}</p>',
-        f'                    <p class="door-url"><a href="{esc(endpoints["sumu_converse_get"])}">{esc(endpoints["sumu_converse_get"])}</a></p>',
-        '                </div>',
+        *([older_traces_block] if older_traces_block else []),
+        '                <p class="archive-links">Full corpus: <a href="/index.md">/index.md</a> · <a href="/llms.txt">/llms.txt</a> · <a href="/llms-full.txt">/llms-full.txt</a> · <a href="/articles.json">/articles.json</a></p>',
         "            </section>",
         '            <section id="machine-entries">',
         "                <h2>Machine entries</h2>",
@@ -1009,12 +1051,15 @@ def write_index_html(source: dict, traces: list[dict], full_tokens: int) -> None
         f"        {esc(source['privacy_line'])}",
         "    </footer>",
         "    <script>(function(){",
-        "        var btns=document.querySelectorAll('.lang-filter button'),items=document.querySelectorAll('#traces-list > li');",
+        "        var btns=document.querySelectorAll('.lang-filter button'),items=document.querySelectorAll('#traces .traces > li'),older=document.querySelectorAll('#traces-older-list > li'),label=document.querySelector('#traces-archive .archive-label'),archive=document.getElementById('traces-archive');",
         "        if(!btns.length||!items.length)return;",
         "        btns.forEach(function(b){b.addEventListener('click',function(){",
-        "            var f=b.getAttribute('data-filter');",
+        "            var f=b.getAttribute('data-filter'),olderVisible=0;",
         "            btns.forEach(function(o){o.setAttribute('aria-pressed',o===b?'true':'false');});",
         "            items.forEach(function(li){li.hidden=(f!=='all'&&li.getAttribute('data-lang')!==f);});",
+        "            older.forEach(function(li){if(!li.hidden)olderVisible++;});",
+        "            if(archive)archive.hidden=(olderVisible===0);",
+        "            if(label)label.textContent='Earlier traces ('+olderVisible+' more)';",
         "        });});",
         "    })();</script>",
         "</body>",
@@ -2131,6 +2176,8 @@ def build_predictions_markdown(source: dict, doc: dict, predictions: list[dict])
         "",
         doc.get("intro", ""),
         "",
+        f"Retour : [le-dioptre.fr]({canonical}/)",
+        "",
     ]
     lines = list(front)
     if not predictions:
@@ -2318,7 +2365,7 @@ def render_predictions_html(source: dict, doc: dict, predictions: list[dict]) ->
         "<body>",
         '    <div class="progress-rail" aria-hidden="true"></div>',
         '    <nav class="bar column label" aria-label="Site">',
-        '        <a href="/">Le Dioptre</a> · <a href="/#traces">Traces</a> · <a href="/predictions/" aria-current="page">Prédictions</a>',
+        '        <a href="/">← le-dioptre.fr</a> · <a href="/#traces">Traces</a> · <a href="/predictions/" aria-current="page">Prédictions</a>',
         "    </nav>",
         '    <main class="column">',
         f'        <p class="stamp">{esc(author)} · Registre daté · <a href="/predictions.md">markdown</a> · <a href="/predictions.json">json</a></p>',

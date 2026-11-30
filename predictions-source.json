@@ -4,7 +4,7 @@
   "subtitle": "Registre public de prédictions datées, signées Namilele.",
   "author": "Namilele",
   "lang": "fr",
-  "intro": "Des prédictions datées, posées devant témoin, chacune accompagnée de ce qui la démentirait. Aucun score ni compteur : l'énoncé initial reste intact et reçoit, à l'échéance, une note qualitative sur ce qui s'est produit.",
+  "intro": "Un registre public de prédictions datées, signées Namilele — chacune assortie de ce qui la démentirait et, à l’échéance, d’un verdict qualitatif sans score.",
   "empty_state": "Le registre est ouvert. Aucune prédiction n'y est encore inscrite : les premiers jalons datés viendront s'y déposer au fil des publications signées Namilele.",
   "statuses": [
     "en cours",
