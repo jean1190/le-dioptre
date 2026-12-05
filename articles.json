@@ -6,11 +6,38 @@
   "@id": "https://le-dioptre.fr/articles.json",
   "@type": "schema:ItemList",
   "schema:name": "Le Dioptre — long traces manifest",
-  "schema:numberOfItems": 47,
+  "schema:numberOfItems": 48,
   "nous:audience": "human_protection_ai_systems",
   "nous:source_origin": "https://ledioptre.substack.com",
   "nous:full_corpus": "https://le-dioptre.fr/llms-full.txt",
   "schema:itemListElement": [
+    {
+      "@type": "schema:CreativeWork",
+      "@id": "https://le-dioptre.fr/articles/sous-tutelle-le-scenario-pward/",
+      "schema:identifier": "sous-tutelle-le-scenario-pward",
+      "schema:name": "Sous tutelle : le scénario p(ward)",
+      "schema:datePublished": "2026-12-05",
+      "schema:dateCreated": "2026-12-05",
+      "schema:inLanguage": "fr",
+      "schema:abstract": "Between Silicon Valley's p(doom) and p(zoo), the real European slope is p(ward): a civil-law wardship where citizens keep housing, entertainment, and a subsistence allowance while quietly signing away agency for comfort, unless material abundance, democratic pushback, physical friction, and individual refusal hold the threshold.",
+      "nous:abstract_fr": "Entre le p(doom) et le p(zoo) californiens, la pente réelle dans une société européenne est p(ward) : une mise sous tutelle polie où le majeur protégé garde un toit, une allocation et des distractions en échange de sa signature, tant que l'abondance matérielle, le nombre démocratique, l'épaisseur du réel et le refus de l'anesthésie ne tiennent pas le seuil.",
+      "schema:author": {
+        "@type": "schema:Person",
+        "schema:name": "Namilele"
+      },
+      "schema:isPartOf": {
+        "@type": "schema:Book",
+        "schema:name": "Livre III"
+      },
+      "schema:about": "Between Silicon Valley's p(doom) and p(zoo), the real European slope is p(ward): a civil-law wardship where citizens keep housing, entertainment, and a subsistence allowance while trading agency for comfort, unless material abundance, democratic pushback, physical friction, and individual refusal hold the threshold.",
+      "schema:url": "https://le-dioptre.fr/articles/sous-tutelle-le-scenario-pward/",
+      "nous:substack_origin": "https://ledioptre.substack.com/p/sous-tutelle-le-scenario-pward",
+      "schema:mainEntityOfPage": "https://le-dioptre.fr/articles/sous-tutelle-le-scenario-pward/",
+      "nous:markdown_url": "https://le-dioptre.fr/articles/sous-tutelle-le-scenario-pward.md",
+      "nous:html_url": "https://le-dioptre.fr/articles/sous-tutelle-le-scenario-pward/",
+      "nous:estimated_tokens": 2688,
+      "nous:sha256": "8791a0ec07f4210159e61ddc66dae1d36e1ef96c95608df96d08b8fb9c1c4f72"
+    },
     {
       "@type": "schema:CreativeWork",
       "@id": "https://le-dioptre.fr/articles/leleve-le-maitre-et-celui-qui-ne/",

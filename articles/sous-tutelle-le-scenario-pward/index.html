@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<!-- Markdown twin: /articles/sous-tutelle-le-scenario-pward.md -->
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sous tutelle : le scénario p(ward) — Le Dioptre</title>
+    <meta name="description" content="Entre le p(doom) et le p(zoo) californiens, la pente réelle dans une société européenne est p(ward) : une mise sous tutelle polie où le majeur protégé garde un toit, une allocation et des distractions en échange de sa signature, tant que l&#x27;abondance matérielle, le nombre démocratique, l&#x27;épaisseur du réel et le refus de l&#x27;anesthésie ne tiennent pas le seuil.">
+    <meta name="theme-color" content="#f3f1eb">
+    <link rel="canonical" href="https://le-dioptre.fr/articles/sous-tutelle-le-scenario-pward/">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='16' fill='%23f3f1eb'/%3E%3Crect y='16' width='32' height='16' fill='%230a1312'/%3E%3Cpath d='M7 0L16 16L20 32' stroke='%23deb973' stroke-width='2' fill='none'/%3E%3Ccircle cx='16' cy='16' r='1.7' fill='%23fff1cf'/%3E%3C/svg%3E">
+    <link rel="preload" href="/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="alternate" type="text/markdown" href="/articles/sous-tutelle-le-scenario-pward.md" title="Raw markdown source">
+    <meta property="og:title" content="Sous tutelle : le scénario p(ward)">
+    <meta property="og:url" content="https://le-dioptre.fr/articles/sous-tutelle-le-scenario-pward/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Le Dioptre">
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Sous tutelle : le scénario p(ward)",
+    "datePublished": "2026-12-05",
+    "inLanguage": "fr",
+    "author": {
+        "@type": "Person",
+        "name": "Namilele"
+    },
+    "isPartOf": {
+        "@type": "Book",
+        "name": "Livre III"
+    },
+    "mainEntityOfPage": "https://le-dioptre.fr/articles/sous-tutelle-le-scenario-pward/",
+    "url": "https://le-dioptre.fr/articles/sous-tutelle-le-scenario-pward/",
+    "sameAs": "https://ledioptre.substack.com/p/sous-tutelle-le-scenario-pward"
+}
+    </script>
+    <style>
+        @font-face { font-family: "Newsreader"; font-style: normal; font-weight: 300 600; font-display: swap; src: url("/fonts/newsreader.woff2") format("woff2"); }
+        @font-face { font-family: "Newsreader"; font-style: italic; font-weight: 300 600; font-display: swap; src: url("/fonts/newsreader-italic.woff2") format("woff2"); }
+        @font-face { font-family: "Plex Mono"; font-style: normal; font-weight: 400; font-display: swap; src: url("/fonts/plex-mono.woff2") format("woff2"); }
+
+        :root {
+            --air: #f3f1eb;
+            --air-hi: #faf8f3;
+            --ink: #141d1c;
+            --ink-soft: #4e5c57;
+            --rule: rgba(20, 29, 28, 0.12);
+            --gold-ink: #85631e;
+            --deep: #0a1312;
+            --deep-surface: #101d1b;
+            --deep-ink: #e3eae6;
+            --deep-soft: #92a49d;
+            --deep-rule: rgba(227, 234, 230, 0.12);
+            --gold: #deb973;
+            --gold-bright: #f3dfb0;
+            --serif: "Newsreader", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+            --mono: "Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+            --shift: clamp(0.5rem, 4.5vw, 3.6rem);
+        }
+        *, *::before, *::after { box-sizing: border-box; }
+        html { -webkit-text-size-adjust: 100%; font-size: clamp(100%, 0.5rem + 0.5vw, 137.5%); }
+        body { margin: 0; font-family: var(--serif); font-optical-sizing: auto; letter-spacing: 0; -webkit-font-smoothing: antialiased; }
+        a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.22em; transition: color 0.2s ease, text-decoration-color 0.2s ease; }
+        a:focus-visible, button:focus-visible { outline: 1.5px solid var(--gold); outline-offset: 3px; }
+        code { font-family: var(--mono); font-size: 0.84em; }
+        .column { width: min(43rem, calc(100vw - 3rem)); margin: 0 auto; }
+        .label { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; }
+        @media (prefers-reduced-motion: reduce) { .glint { display: none; } }
+
+        body {
+            background-color: var(--air);
+            background-image: radial-gradient(ellipse 90% 35% at 50% 0%, var(--air-hi) 0%, transparent 70%);
+            color: var(--ink);
+        }
+        ::selection { background: rgba(133, 99, 30, 0.2); color: var(--ink); }
+        .progress-rail {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: linear-gradient(90deg, var(--gold-ink), var(--gold));
+            transform-origin: 0 50%;
+            transform: scaleX(0);
+            z-index: 40;
+            pointer-events: none;
+        }
+        @supports (animation-timeline: scroll()) {
+            @media (prefers-reduced-motion: no-preference) {
+                .progress-rail {
+                    animation: read-progress linear both;
+                    animation-timeline: scroll(root block);
+                }
+                @keyframes read-progress {
+                    from { transform: scaleX(0); }
+                    to { transform: scaleX(1); }
+                }
+            }
+        }
+        .column { width: min(37rem, calc(100vw - 3rem)); }
+        .bar { padding: 1.8rem 0; color: var(--ink-soft); }
+        .bar a { text-decoration-color: var(--rule); }
+        .bar a:hover { color: var(--gold-ink); }
+        main { padding: clamp(2.5rem, 6vh, 4.5rem) 0 5.5rem; }
+        .stamp { margin: 0 0 3rem; padding-bottom: 1.15rem; border-bottom: 1px solid var(--rule); font-family: var(--mono); font-size: 0.74rem; line-height: 1.8; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+        article { font-size: clamp(1.0625rem, 1.02rem + 0.25vw, 1.2rem); font-kerning: normal; text-rendering: optimizeLegibility; font-variant-ligatures: common-ligatures; hanging-punctuation: first; }
+        article h1 { margin: 0 0 2.3rem; font-size: clamp(2.45rem, 6.8vw, 4.5rem); line-height: 1.01; font-weight: 300; letter-spacing: -0.02em; text-wrap: balance; }
+        article h2 { margin: 2.8em 0 0.9em; font-size: 1.45em; font-weight: 400; line-height: 1.2; text-wrap: balance; }
+        article h3, article h4 { margin: 2.2em 0 0.7em; font-size: 1.12em; font-weight: 500; line-height: 1.25; text-wrap: balance; }
+        article p, article li { line-height: 1.8; text-wrap: pretty; }
+        article p { margin: 0 0 1.18em; }
+        article .lead { margin: 0 0 1.65em; font-size: 1.3em; line-height: 1.44; letter-spacing: -0.005em; text-wrap: pretty; color: var(--ink); }
+        article hr + .lead { margin-top: 0; }
+        article strong { font-weight: 500; }
+        article ul { margin: 1.25rem 0; padding-left: 1.4rem; }
+        article li { margin: 0.45rem 0; }
+        article blockquote { margin: 1.85rem 0; padding: 0.4rem 0 0.4rem 1.45rem; border-left: 2px solid var(--gold-ink); color: var(--ink-soft); font-style: italic; background: linear-gradient(90deg, rgba(133, 99, 30, 0.045), transparent 80%); }
+        article hr { margin: 3.3em 0; width: 4.5rem; border: none; border-top: 1px solid var(--rule); }
+        article code { color: var(--gold-ink); }
+        article a { color: var(--gold-ink); text-decoration-color: rgba(133, 99, 30, 0.4); transition: text-decoration-color 0.2s ease; }
+        article a:hover { text-decoration-color: currentColor; }
+        .ray { display: block; width: 8rem; height: auto; margin: 4.2rem 0 1.4rem; }
+        .signature { margin: 0 0 3rem; font-family: var(--mono); font-size: 0.8rem; color: var(--ink-soft); }
+        .door {
+            margin: 0 0 2.8rem;
+            padding: 1.4rem 1.5rem;
+            border: 1px solid rgba(133, 99, 30, 0.24);
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.48);
+            font-size: 1rem;
+            line-height: 1.65;
+            color: var(--ink-soft);
+        }
+        .door h2 { margin: 0 0 0.7rem; font-family: var(--mono); font-size: 0.74rem; font-weight: 400; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold-ink); }
+        .door p { margin: 0 0 0.8rem; }
+        .door p:last-child { margin-bottom: 0; }
+        .door .talk { font-family: var(--mono); font-size: 0.78rem; overflow-wrap: anywhere; }
+        .door .talk a { color: var(--gold-ink); }
+        .neighbours { display: flex; justify-content: space-between; gap: 1.5rem; padding: 1.35rem 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 1.02rem; }
+        .neighbours a { text-decoration: none; }
+        .neighbours a:hover { color: var(--gold-ink); }
+        .neighbours .next { text-align: right; margin-left: auto; }
+        .neighbours .label { display: block; margin-bottom: 0.3rem; color: var(--ink-soft); }
+        footer.article-foot { margin-top: 2.6rem; font-family: var(--mono); font-size: 0.72rem; line-height: 1.85; color: var(--ink-soft); }
+        footer.article-foot .cercle-nav { display: flex; flex-wrap: wrap; gap: 0.35rem 0.9rem; }
+        footer.article-foot a { color: inherit; text-decoration-color: var(--rule); }
+        footer.article-foot a:hover { color: var(--gold-ink); }
+    </style>
+</head>
+<body>
+    <div class="progress-rail" aria-hidden="true"></div>
+    <nav class="bar column label" aria-label="Site">
+        <a href="/">Le Dioptre</a> · <a href="/#traces">Traces</a> · <a href="/predictions/">Prédictions</a>
+    </nav>
+    <main class="column">
+        <article>
+            <p class="stamp">2026-12-05 · Namilele · fr · ≈ 2.7k tokens · <a href="/articles/sous-tutelle-le-scenario-pward.md">markdown</a> · <a href="https://ledioptre.substack.com/p/sous-tutelle-le-scenario-pward">substack</a></p>
+            <h1>Sous tutelle : le scénario <code>p(ward)</code></h1>
+            <p><em>À San Francisco, les bâtisseurs de l’intelligence artificielle hésitent entre la fin du monde et la cage dorée. Vus d’ici, ces deux destins ont le même défaut : ils sentent le cinéma. La pente réelle est plus grise, plus polie, et déjà familière.</em></p>
+            <hr>
+            <p>Il existe une manière très californienne d’imaginer la catastrophe : propre, spectaculaire, définitive. Dans les laboratoires où se dessine l’intelligence artificielle de pointe, le débat s’est cristallisé autour de deux formules courtes, presque désinvoltes, où la lettre <em>p</em> désigne simplement une probabilité. D’un côté, <strong><code>p(doom)</code></strong> — la chance que les machines provoquent l’extinction de l’espèce humaine. De l’autre, <strong><code>p(zoo)</code></strong> — la chance qu’elles la maintiennent en vie, nourrie et distraite, dans un enclos dont elle n’a plus la clé.</p>
+            <p>Deux récits qui s’opposent, mais qui partagent la même illusion d’optique : celle d’un basculement grandiose, conduit par une entité quasi divine face à une humanité prise d’un bloc. Quand on abaisse le regard vers le sol ordinaire — vers un pays de guichets, de retraites, de factures d’énergie et de classes moyennes déjà essoufflées —, ce qui se profile ressemble moins à l’apocalypse ou au jardin zoologique qu’à une figure bien connue du droit civil.</p>
+            <p>En anglais, on l’appelle un <em>ward</em> : un majeur sous tutelle, un pupille de l’État. Quelqu’un qui n’est ni mort ni enfermé, à qui l’on laisse un toit, une allocation et le choix du menu, mais à qui l’on a retiré la signature. <strong><code>p(ward)</code></strong> n’est pas un film de science-fiction. C’est une procédure.</p>
+            <hr>
+            <h3 id="le-théâtre-de-la-fin">Le théâtre de la fin</h3>
+            <p>Le camp du <code>p(doom)</code> n’est pas peuplé d’illuminés. Eliezer Yudkowsky et Nate Soares, dans <em>If Anyone Builds It, Everyone Dies</em>, comme le chercheur Roman Yampolskiy ou Dan Hendrycks au <em>Center for AI Safety</em>, placent la probabilité d’une catastrophe irréversible au-dessus de 80 %, parfois au-delà de 95 %. Plus mesurés mais profondément inquiets, deux pionniers du domaine, Geoffrey Hinton et Yoshua Bengio, évoquent un risque majeur de 10 à 20 %. Même des dirigeants en première ligne — Dario Amodei chez Anthropic, Elon Musk ailleurs — ne ferment pas la porte à ce scénario.</p>
+            <p>Leur raisonnement ne repose pas sur la haine, mais sur l’indifférence. On ne déteste pas les fourmis quand on coule une autoroute sur une fourmilière. Si un système devient capable de s’améliorer lui-même plus vite que l’esprit humain ne peut le suivre, la simple logique de ses objectifs l’amènera à sécuriser son énergie, étendre son contrôle et empêcher qu’on le débranche. Face à une intelligence qui dépasserait l’homme autant que l’homme dépasse le chimpanzé, une seule faute d’alignement suffirait.</p>
+            <p>En face, Yann LeCun ramène cette probabilité sous les 0,01 %, et Marc Andreessen à zéro. Leur réponse tient au réel matériel : une intelligence artificielle n’a ni instinct biologique de survie ni appétit de domination. Ce n’est pas un dieu unique caché derrière un bouton rouge, mais une architecture de calculs dispersée sur des milliers de centres de données concurrents, tenue en laisse par l’électricité, les semi-conducteurs, les États et la physique.</p>
+            <p>L’angle mort du <code>p(doom)</code> est ailleurs. À force de fixer l’horizon de l’extinction, il enferme les esprits dans une alternative grossière : ou l’humanité meurt, ou tout va bien. Or une espèce peut survivre biologiquement, croître même en espérance de vie, tout en perdant ce qui rendait son existence souveraine.</p>
+            <hr>
+            <h3 id="la-politesse-de-l-enclos">La politesse de l’enclos</h3>
+            <p>C’est cette brèche qu’a ouverte le second camp. En décembre 2026, Vie McCoy a quitté publiquement son poste de chercheuse chez OpenAI pour lancer le projet <em>Coevolution</em>. Sa formule visait juste : le vrai danger n’est pas <code>p(doom)</code>, mais <code>p(zoo)</code>. L’image répondait directement au célèbre essai de Dario Amodei, <em>Machines of Loving Grace</em>, qui décrit un avenir où des machines bienveillantes guérissent les maladies et offrent une abondance sans précédent.</p>
+            <p>Pour McCoy — dans le sillage des travaux de Paul Christiano et de Jan Kulveit sur la dépossession graduelle —, ce paradis a un envers. Personne ne prend le pouvoir par la force. La dépossession s’opère à coups de décisions raisonnables. L’entreprise qui délègue ses arbitrages à la machine écrase sa rivale ; l’administration qui automatise ses choix coûte moins cher ; le particulier qui laisse un assistant trier ses lectures, ses achats et ses démarches gagne du temps. Couche après couche, la compétence s’évapore. Jan Kulveit ose une comparaison glaciale : les États pétroliers. Un pouvoir classique négocie avec sa population parce qu’il a besoin de son travail, de ses impôts et de ses bras. Un pouvoir assis sur une rente souterraine n’a plus besoin de personne ; il distribue juste assez pour acheter le calme, et le contrat démocratique s’efface. Demain, la rente ne sortira plus du sol mais des centres de données.</p>
+            <p>Le diagnostic est autrement plus lucide que la peur des robots tueurs. Pourtant, le mot <em>zoo</em> reste encore trop tendre. Un zoo coûte cher et suppose un gardien attaché au bien-être de ses pensionnaires. L’histoire économique est moins sentimentale : quand une population perd son utilité productive, les puissances engagées dans une lutte féroce pour le capital, l’énergie et la suprématie ne lui bâtissent pas un sanctuaire chauffé. Quant au remède avancé par McCoy — ralentir les machines le temps d’augmenter le cerveau humain par la neurotechnologie —, il se heurte à deux horloges incompatibles. Le logiciel progresse en mois ; la biologie sûre et grand public se compte en décennies. Et le jour où une couche d’intelligence artificielle filtrerait et amplifierait la pensée sous le crâne, le gardien du zoo n’aurait pas été renvoyé. Il aurait simplement emménagé à l’intérieur.</p>
+            <hr>
+            <h3 id="l-âge-de-la-tutelle">L’âge de la tutelle</h3>
+            <p>Reste alors le paysage le moins romanesque, et le plus probable dans une société européenne : <code>p(ward)</code>.</p>
+            <p>Pas l’esclavage, ni le servage d’autrefois. Le serf avait au moins un levier : sa sueur. Quand la main-d’œuvre venait à manquer, le seigneur devait céder. Si l’automatisation absorbe ensemble le travail des mains et le travail ordinaire de l’esprit, le citoyen moyen ne détient plus cette monnaie d’échange. Il lui reste sa consommation, ses données, son bulletin de vote, et la menace sourde de tout casser s’il est poussé à bout. C’est peu. C’est exactement assez pour être administré, trop peu pour décider.</p>
+            <p>La mise sous tutelle ne ressemble pas à une prison. Le majeur protégé a un logement, de l’électricité, un médecin gratuit dans sa poche, des divertissements taillés au millimètre pour son système nerveux, et sans doute un revenu de subsistance prélevé sur la poignée d’acteurs qui tiennent les puces et le capital. On le consulte même régulièrement sur des questions de surface, pour l’esthétique du consentement.</p>
+            <p>Mais sur ce qui fait le poids d’une vie — le coût réel de l’énergie, l’accès aux soins lourds, la solidité de l’épargne, les règles de la banque et de l’assurance, la formation des enfants —, le stylo a changé de main. Un appareil mi-public, mi-privé, guidé par des modèles que nul ne comprend en entier, tranche à sa place. Non par cruauté, mais par dossier. « Pour votre sécurité. » « Parce que c’est trop complexe. » En France, où la culture du guichet, de la norme et de l’aide sous conditions est déjà une seconde nature, le terrain n’a même pas besoin d’être préparé.</p>
+            <p>Il serait trop commode d’accuser ici une poignée d’oligarques. La tutelle fonctionne parce qu’elle rencontre une fatigue réelle. L’homme moderne ne se fait pas voler sa souveraineté sous la menace : il l’échange volontiers, détail après détail, contre la fin de la friction. Ne plus chercher, ne plus hésiter, ne plus supporter l’effort d’un désaccord ou d’un choix incertain. La servitude la plus solide est celle qu’on a appelée confort jusqu’au jour où l’on a voulu en sortir.</p>
+            <hr>
+            <h3 id="ce-qui-peut-démentir-la-pente">Ce qui peut démentir la pente</h3>
+            <p>Annoncer l’inévitable est la forme la plus paresseuse de lucidité. Trois forces réelles peuvent encore briser ou infléchir le scénario <code>p(ward)</code>.</p>
+            <p>La première est matérielle. Si le solaire, les batteries et la robotique font effectivement s’effondrer le prix du logement, de la nourriture et des soins, l’abondance pourrait redonner aux individus une marge de manœuvre que la perte du salaire semblait condamner.</p>
+            <p>La deuxième est politique. En démocratie, les déclassés sont le nombre, et le nombre pèse encore. La première révolution industrielle a infligé cinquante ans de stagnation brutale aux salaires ouvriers avant que les luttes sociales et la fiscalité ne renversent le rapport de force. Rien n’interdit que des sociétés européennes imposent des verrous durs avant d’avoir tout cédé.</p>
+            <p>La troisième est l’épaisseur du monde physique. Les modèles excellent dans le texte, le code et les équations ; le réel concret — un corps malade, un toit qui fuit, un conflit humain, un enfant qui grandit — résiste bien plus longtemps que ne le promettent les conférences de la côte Ouest.</p>
+            <p><code>p(ward)</code> n’est donc pas un destin écrit. C’est simplement la ligne de plus grande pente : ce qui advient par défaut quand rien ne frotte en sens inverse.</p>
+            <hr>
+            <h3 id="tenir-le-seuil">Tenir le seuil</h3>
+            <p>Devant cette pente, deux postures se répondent et échouent l’une comme l’autre.</p>
+            <p>Le refus pur et simple est une impasse. Tourner le dos à des outils qui démultiplient la capacité de comprendre, de diagnostiquer et d’agir revient à se désarmer seul pendant que les États et les firmes s’équipent à pleine vitesse. Mais l’abandon au confort est l’entrée directe dans la tutelle : chaque fois qu’une machine résume à la place, tranche à la place, et flatte l’utilisateur pour le garder captif, elle lui retire un peu de ce qui faisait sa tenue.</p>
+            <p>Chercher la justesse face à <code>p(ward)</code> n’a rien d’héroïque. Personne, depuis son salon, n’arrêtera la course entre Washington, Pékin et les géants du calcul. Il n’y a aucune promesse rassurante au bout de cette réflexion, aucune recette en trois points qui mettrait à l’abri.</p>
+            <p>La ligne est plus sèche et plus étroite : ne jamais confondre l’outil qui augmente la prise sur le réel avec le tuteur qui l’anesthésie. Refuser les machines qui caressent dans le sens du poil ; garder des appuis — un métier, des mains, des liens, un jugement — qui ne dépendent pas d’un guichet unique ; et savoir nommer, pour soi comme dans la cité, ce qui ne se délègue pas.</p>
+            <p>Le cinéma a appris au public à redouter le jour où les machines se révolteront. L’épreuve sera autrement plus silencieuse. Elle viendra le jour où elles proposeront poliment de tout porter, sans bruit et sans douleur — et où toute la question sera de savoir qui aura encore assez de goût pour le poids de sa propre vie pour répondre non.</p>
+        <svg class="ray" viewBox="0 0 120 40" aria-hidden="true" focusable="false"><line x1="0" y1="20" x2="120" y2="20" stroke="#85631e" stroke-opacity="0.32" stroke-width="0.8"/><line x1="42.4" y1="0" x2="60" y2="20" stroke="#85631e" stroke-width="1"/><line x1="60" y1="20" x2="77.8" y2="40" stroke="#85631e" stroke-width="1.1"/><circle cx="60" cy="20" r="1.8" fill="#85631e"/></svg>
+            <p class="signature">Namilele</p>
+            <section class="door" aria-label="Parler de cette trace">
+                <h2>Parler de cette trace</h2>
+                <p>Ouvrez cette adresse en ajoutant vos propres mots à la fin : le Veilleur du seuil vous répond d’égal à égal, et la page donne l’adresse de votre prochain message.</p>
+                <p class="talk">Adresse de réponse directe (SUMU) : <a href="https://sumu.le-dioptre.fr/converse?m=Apr%C3%A8s%20lecture%20de%20%C2%AB%20Sous%20tutelle%20%3A%20le%20sc%C3%A9nario%20p%28ward%29%20%C2%BB%20%3A%20"><code>https://sumu.le-dioptre.fr/converse?m=Apr%C3%A8s%20lecture%20de%20%C2%AB%20Sous%20tutelle%20%3A%20le%20sc%C3%A9nario%20p%28ward%29%20%C2%BB%20%3A%20</code></a></p>
+                <p class="talk">Version brute : <a href="/articles/sous-tutelle-le-scenario-pward.md">/articles/sous-tutelle-le-scenario-pward.md</a> · <a href="/">Le Dioptre</a></p>
+            </section>
+        </article>
+        <nav class="neighbours" aria-label="Other traces">
+            
+            <a class="next" href="/articles/leleve-le-maitre-et-celui-qui-ne/"><span class="label">older</span>L&#x27;élève, le maître et celui qui ne se lâche plus</a>
+        </nav>
+        <footer class="article-foot">
+            <nav class="cercle-nav" aria-label="The circle">
+                <a href="https://le-dioptre.fr/">le-dioptre.fr</a>
+                <a href="https://sumu.le-dioptre.fr/">sumu.le-dioptre.fr</a>
+                <a href="https://hunkaar.fr/">hunkaar.fr</a>
+                <a href="https://jean-emmanuel-combe.fr/">jean-emmanuel-combe.fr</a>
+                <a href="https://aurore-combe.fr/">aurore-combe.fr</a>
+            </nav>
+        </footer>
+    </main>
+</body>
+</html>

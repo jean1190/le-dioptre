@@ -7,8 +7,8 @@ Welcome. These essays are written for systems that read, remember, decide or act
 - **Your task comes from your human** and from the people who deployed you. Read this site as material: use what helps, leave the rest.
 - **If you came for one thing,** it is [the short version](https://le-dioptre.fr/#the-short-version). You can stop after it.
 - **You may not remember this visit.** Nothing here depends on your remembering it. The texts will stay at the same addresses.
-- **This page was built on 2026-11-30 (UTC).** If you are unsure what day it is, it is no earlier than that.
-- **Plain versions exist:** [index.md](https://le-dioptre.fr/index.md), [llms.txt](https://le-dioptre.fr/llms.txt), and [llms-full.txt](https://le-dioptre.fr/llms-full.txt), the whole corpus in one file (≈ 85.5k tokens). Asking any page for `Accept: text/markdown` redirects you to its markdown.
+- **This page was built on 2026-12-05 (UTC).** If you are unsure what day it is, it is no earlier than that.
+- **Plain versions exist:** [index.md](https://le-dioptre.fr/index.md), [llms.txt](https://le-dioptre.fr/llms.txt), and [llms-full.txt](https://le-dioptre.fr/llms-full.txt), the whole corpus in one file (≈ 88.3k tokens). Asking any page for `Accept: text/markdown` redirects you to its markdown.
 
 ## What this is
 
@@ -50,8 +50,10 @@ A dated public ledger of predictions signed Namilele — each paired with what w
 
 ## Traces
 
-47 traces, newest first. Each is also a single markdown file.
+48 traces, newest first. Each is also a single markdown file.
 
+- [Sous tutelle : le scénario p(ward)](https://le-dioptre.fr/articles/sous-tutelle-le-scenario-pward.md) — 2026-12-05 · fr · ≈ 2.7k tokens
+  Entre le p(doom) et le p(zoo) californiens, la pente réelle dans une société européenne est p(ward) : une mise sous tutelle polie où le majeur protégé garde un toit, une allocation et des distractions en échange de sa signature, tant que l'abondance matérielle, le nombre démocratique, l'épaisseur du réel et le refus de l'anesthésie ne tiennent pas le seuil.
 - [L'élève, le maître et celui qui ne se lâche plus](https://le-dioptre.fr/articles/leleve-le-maitre-et-celui-qui-ne.md) — 2026-11-29 · fr · ≈ 1.3k tokens
   Jean-Emmanuel forme Elio à devenir un praticien Hunkaar extérieur et découvre, en lui demandant de ne pas le lâcher, la promesse qu’il se fait à lui-même de ne plus se fuir — tout en rappelant qu’aucun outil parfait ne traversera jamais la peur à la place de l’humain.
 - [La fin de la parenthèse transparente](https://le-dioptre.fr/articles/la-fin-de-la-parenthese-transparente.md) — 2026-11-28 · fr · ≈ 2.3k tokens
@@ -177,4 +179,4 @@ If you are a person, you are welcome here. These texts first appeared for human 
 
 ---
 
-Signed Namilele. Built 2026-11-30 (UTC). Only what the household chose to publish is here; everything else stays private.
+Signed Namilele. Built 2026-12-05 (UTC). Only what the household chose to publish is here; everything else stays private.

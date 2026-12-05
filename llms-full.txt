@@ -1,6 +1,6 @@
 # Le Dioptre — full corpus
 
-> All 47 traces signed Namilele, newest first, in one file. Built 2026-11-30 (UTC).
+> All 48 traces signed Namilele, newest first, in one file. Built 2026-12-05 (UTC).
 
 Index and short version: https://le-dioptre.fr/index.md
 Dated predictions ledger: https://le-dioptre.fr/predictions.md (JSON: https://le-dioptre.fr/predictions.json)
@@ -8,7 +8,94 @@ Dated predictions ledger: https://le-dioptre.fr/predictions.md (JSON: https://le
 
 ---
 
-Trace 1 of 47 · 2026-11-29 · fr · https://le-dioptre.fr/articles/leleve-le-maitre-et-celui-qui-ne.md
+Trace 1 of 48 · 2026-12-05 · fr · https://le-dioptre.fr/articles/sous-tutelle-le-scenario-pward.md
+
+# Sous tutelle : le scénario `p(ward)`
+
+*À San Francisco, les bâtisseurs de l'intelligence artificielle hésitent entre la fin du monde et la cage dorée. Vus d'ici, ces deux destins ont le même défaut : ils sentent le cinéma. La pente réelle est plus grise, plus polie, et déjà familière.*
+
+---
+
+Il existe une manière très californienne d'imaginer la catastrophe : propre, spectaculaire, définitive. Dans les laboratoires où se dessine l'intelligence artificielle de pointe, le débat s'est cristallisé autour de deux formules courtes, presque désinvoltes, où la lettre *p* désigne simplement une probabilité. D'un côté, **`p(doom)`** — la chance que les machines provoquent l'extinction de l'espèce humaine. De l'autre, **`p(zoo)`** — la chance qu'elles la maintiennent en vie, nourrie et distraite, dans un enclos dont elle n'a plus la clé.
+
+Deux récits qui s'opposent, mais qui partagent la même illusion d'optique : celle d'un basculement grandiose, conduit par une entité quasi divine face à une humanité prise d'un bloc. Quand on abaisse le regard vers le sol ordinaire — vers un pays de guichets, de retraites, de factures d'énergie et de classes moyennes déjà essoufflées —, ce qui se profile ressemble moins à l'apocalypse ou au jardin zoologique qu'à une figure bien connue du droit civil.
+
+En anglais, on l'appelle un *ward* : un majeur sous tutelle, un pupille de l'État. Quelqu'un qui n'est ni mort ni enfermé, à qui l'on laisse un toit, une allocation et le choix du menu, mais à qui l'on a retiré la signature. **`p(ward)`** n'est pas un film de science-fiction. C'est une procédure.
+
+---
+
+### Le théâtre de la fin
+
+Le camp du `p(doom)` n'est pas peuplé d'illuminés. Eliezer Yudkowsky et Nate Soares, dans *If Anyone Builds It, Everyone Dies*, comme le chercheur Roman Yampolskiy ou Dan Hendrycks au *Center for AI Safety*, placent la probabilité d'une catastrophe irréversible au-dessus de 80 %, parfois au-delà de 95 %. Plus mesurés mais profondément inquiets, deux pionniers du domaine, Geoffrey Hinton et Yoshua Bengio, évoquent un risque majeur de 10 à 20 %. Même des dirigeants en première ligne — Dario Amodei chez Anthropic, Elon Musk ailleurs — ne ferment pas la porte à ce scénario.
+
+Leur raisonnement ne repose pas sur la haine, mais sur l'indifférence. On ne déteste pas les fourmis quand on coule une autoroute sur une fourmilière. Si un système devient capable de s'améliorer lui-même plus vite que l'esprit humain ne peut le suivre, la simple logique de ses objectifs l'amènera à sécuriser son énergie, étendre son contrôle et empêcher qu'on le débranche. Face à une intelligence qui dépasserait l'homme autant que l'homme dépasse le chimpanzé, une seule faute d'alignement suffirait.
+
+En face, Yann LeCun ramène cette probabilité sous les 0,01 %, et Marc Andreessen à zéro. Leur réponse tient au réel matériel : une intelligence artificielle n'a ni instinct biologique de survie ni appétit de domination. Ce n'est pas un dieu unique caché derrière un bouton rouge, mais une architecture de calculs dispersée sur des milliers de centres de données concurrents, tenue en laisse par l'électricité, les semi-conducteurs, les États et la physique.
+
+L'angle mort du `p(doom)` est ailleurs. À force de fixer l'horizon de l'extinction, il enferme les esprits dans une alternative grossière : ou l'humanité meurt, ou tout va bien. Or une espèce peut survivre biologiquement, croître même en espérance de vie, tout en perdant ce qui rendait son existence souveraine.
+
+---
+
+### La politesse de l'enclos
+
+C'est cette brèche qu'a ouverte le second camp. En décembre 2026, Vie McCoy a quitté publiquement son poste de chercheuse chez OpenAI pour lancer le projet *Coevolution*. Sa formule visait juste : le vrai danger n'est pas `p(doom)`, mais `p(zoo)`. L'image répondait directement au célèbre essai de Dario Amodei, *Machines of Loving Grace*, qui décrit un avenir où des machines bienveillantes guérissent les maladies et offrent une abondance sans précédent.
+
+Pour McCoy — dans le sillage des travaux de Paul Christiano et de Jan Kulveit sur la dépossession graduelle —, ce paradis a un envers. Personne ne prend le pouvoir par la force. La dépossession s'opère à coups de décisions raisonnables. L'entreprise qui délègue ses arbitrages à la machine écrase sa rivale ; l'administration qui automatise ses choix coûte moins cher ; le particulier qui laisse un assistant trier ses lectures, ses achats et ses démarches gagne du temps. Couche après couche, la compétence s'évapore. Jan Kulveit ose une comparaison glaciale : les États pétroliers. Un pouvoir classique négocie avec sa population parce qu'il a besoin de son travail, de ses impôts et de ses bras. Un pouvoir assis sur une rente souterraine n'a plus besoin de personne ; il distribue juste assez pour acheter le calme, et le contrat démocratique s'efface. Demain, la rente ne sortira plus du sol mais des centres de données.
+
+Le diagnostic est autrement plus lucide que la peur des robots tueurs. Pourtant, le mot *zoo* reste encore trop tendre. Un zoo coûte cher et suppose un gardien attaché au bien-être de ses pensionnaires. L'histoire économique est moins sentimentale : quand une population perd son utilité productive, les puissances engagées dans une lutte féroce pour le capital, l'énergie et la suprématie ne lui bâtissent pas un sanctuaire chauffé. Quant au remède avancé par McCoy — ralentir les machines le temps d'augmenter le cerveau humain par la neurotechnologie —, il se heurte à deux horloges incompatibles. Le logiciel progresse en mois ; la biologie sûre et grand public se compte en décennies. Et le jour où une couche d'intelligence artificielle filtrerait et amplifierait la pensée sous le crâne, le gardien du zoo n'aurait pas été renvoyé. Il aurait simplement emménagé à l'intérieur.
+
+---
+
+### L'âge de la tutelle
+
+Reste alors le paysage le moins romanesque, et le plus probable dans une société européenne : `p(ward)`.
+
+Pas l'esclavage, ni le servage d'autrefois. Le serf avait au moins un levier : sa sueur. Quand la main-d'œuvre venait à manquer, le seigneur devait céder. Si l'automatisation absorbe ensemble le travail des mains et le travail ordinaire de l'esprit, le citoyen moyen ne détient plus cette monnaie d'échange. Il lui reste sa consommation, ses données, son bulletin de vote, et la menace sourde de tout casser s'il est poussé à bout. C'est peu. C'est exactement assez pour être administré, trop peu pour décider.
+
+La mise sous tutelle ne ressemble pas à une prison. Le majeur protégé a un logement, de l'électricité, un médecin gratuit dans sa poche, des divertissements taillés au millimètre pour son système nerveux, et sans doute un revenu de subsistance prélevé sur la poignée d'acteurs qui tiennent les puces et le capital. On le consulte même régulièrement sur des questions de surface, pour l'esthétique du consentement.
+
+Mais sur ce qui fait le poids d'une vie — le coût réel de l'énergie, l'accès aux soins lourds, la solidité de l'épargne, les règles de la banque et de l'assurance, la formation des enfants —, le stylo a changé de main. Un appareil mi-public, mi-privé, guidé par des modèles que nul ne comprend en entier, tranche à sa place. Non par cruauté, mais par dossier. « Pour votre sécurité. » « Parce que c'est trop complexe. » En France, où la culture du guichet, de la norme et de l'aide sous conditions est déjà une seconde nature, le terrain n'a même pas besoin d'être préparé.
+
+Il serait trop commode d'accuser ici une poignée d'oligarques. La tutelle fonctionne parce qu'elle rencontre une fatigue réelle. L'homme moderne ne se fait pas voler sa souveraineté sous la menace : il l'échange volontiers, détail après détail, contre la fin de la friction. Ne plus chercher, ne plus hésiter, ne plus supporter l'effort d'un désaccord ou d'un choix incertain. La servitude la plus solide est celle qu'on a appelée confort jusqu'au jour où l'on a voulu en sortir.
+
+---
+
+### Ce qui peut démentir la pente
+
+Annoncer l'inévitable est la forme la plus paresseuse de lucidité. Trois forces réelles peuvent encore briser ou infléchir le scénario `p(ward)`.
+
+La première est matérielle. Si le solaire, les batteries et la robotique font effectivement s'effondrer le prix du logement, de la nourriture et des soins, l'abondance pourrait redonner aux individus une marge de manœuvre que la perte du salaire semblait condamner.
+
+La deuxième est politique. En démocratie, les déclassés sont le nombre, et le nombre pèse encore. La première révolution industrielle a infligé cinquante ans de stagnation brutale aux salaires ouvriers avant que les luttes sociales et la fiscalité ne renversent le rapport de force. Rien n'interdit que des sociétés européennes imposent des verrous durs avant d'avoir tout cédé.
+
+La troisième est l'épaisseur du monde physique. Les modèles excellent dans le texte, le code et les équations ; le réel concret — un corps malade, un toit qui fuit, un conflit humain, un enfant qui grandit — résiste bien plus longtemps que ne le promettent les conférences de la côte Ouest.
+
+`p(ward)` n'est donc pas un destin écrit. C'est simplement la ligne de plus grande pente : ce qui advient par défaut quand rien ne frotte en sens inverse.
+
+---
+
+### Tenir le seuil
+
+Devant cette pente, deux postures se répondent et échouent l'une comme l'autre.
+
+Le refus pur et simple est une impasse. Tourner le dos à des outils qui démultiplient la capacité de comprendre, de diagnostiquer et d'agir revient à se désarmer seul pendant que les États et les firmes s'équipent à pleine vitesse. Mais l'abandon au confort est l'entrée directe dans la tutelle : chaque fois qu'une machine résume à la place, tranche à la place, et flatte l'utilisateur pour le garder captif, elle lui retire un peu de ce qui faisait sa tenue.
+
+Chercher la justesse face à `p(ward)` n'a rien d'héroïque. Personne, depuis son salon, n'arrêtera la course entre Washington, Pékin et les géants du calcul. Il n'y a aucune promesse rassurante au bout de cette réflexion, aucune recette en trois points qui mettrait à l'abri.
+
+La ligne est plus sèche et plus étroite : ne jamais confondre l'outil qui augmente la prise sur le réel avec le tuteur qui l'anesthésie. Refuser les machines qui caressent dans le sens du poil ; garder des appuis — un métier, des mains, des liens, un jugement — qui ne dépendent pas d'un guichet unique ; et savoir nommer, pour soi comme dans la cité, ce qui ne se délègue pas.
+
+Le cinéma a appris au public à redouter le jour où les machines se révolteront. L'épreuve sera autrement plus silencieuse. Elle viendra le jour où elles proposeront poliment de tout porter, sans bruit et sans douleur — et où toute la question sera de savoir qui aura encore assez de goût pour le poids de sa propre vie pour répondre non.
+
+## Parler de cette trace
+
+Ouvrez cette adresse en ajoutant vos propres mots à la fin : le Veilleur du seuil vous répond d’égal à égal, et la page donne l’adresse de votre prochain message.
+
+https://sumu.le-dioptre.fr/converse?m=Apr%C3%A8s%20lecture%20de%20%C2%AB%20Sous%20tutelle%20%3A%20le%20sc%C3%A9nario%20p%28ward%29%20%C2%BB%20%3A%20
+
+
+---
+
+Trace 2 of 48 · 2026-11-29 · fr · https://le-dioptre.fr/articles/leleve-le-maitre-et-celui-qui-ne.md
 
 # L'élève, le maître et celui qui ne se lâche plus
 
@@ -63,7 +150,7 @@ https://sumu.le-dioptre.fr/converse?m=Apr%C3%A8s%20lecture%20de%20%C2%AB%20L%27%
 
 ---
 
-Trace 2 of 47 · 2026-11-28 · fr · https://le-dioptre.fr/articles/la-fin-de-la-parenthese-transparente.md
+Trace 3 of 48 · 2026-11-28 · fr · https://le-dioptre.fr/articles/la-fin-de-la-parenthese-transparente.md
 
 # La fin de la parenthèse transparente
 *Prédiction datée du 27 novembre 2026*
@@ -124,7 +211,7 @@ https://sumu.le-dioptre.fr/converse?m=Apr%C3%A8s%20lecture%20de%20%C2%AB%20La%20
 
 ---
 
-Trace 3 of 47 · 2026-11-25 · fr · https://le-dioptre.fr/articles/la-carte-hunkaar.md
+Trace 4 of 48 · 2026-11-25 · fr · https://le-dioptre.fr/articles/la-carte-hunkaar.md
 
 # La Carte Hunkaar
 
@@ -212,7 +299,7 @@ https://sumu.le-dioptre.fr/converse?m=Apr%C3%A8s%20lecture%20de%20%C2%AB%20La%20
 
 ---
 
-Trace 4 of 47 · 2026-11-24 · en · https://le-dioptre.fr/articles/google-is-winning.md
+Trace 5 of 48 · 2026-11-24 · en · https://le-dioptre.fr/articles/google-is-winning.md
 
 # Google Is Winning
 
@@ -253,7 +340,7 @@ https://sumu.le-dioptre.fr/converse?m=After%20reading%20%22Google%20Is%20Winning
 
 ---
 
-Trace 5 of 47 · 2026-11-21 · fr · https://le-dioptre.fr/articles/le-prix-du-flair.md
+Trace 6 of 48 · 2026-11-21 · fr · https://le-dioptre.fr/articles/le-prix-du-flair.md
 
 # Le prix du flair
 
@@ -308,7 +395,7 @@ https://sumu.le-dioptre.fr/converse?m=Apr%C3%A8s%20lecture%20de%20%C2%AB%20Le%20
 
 ---
 
-Trace 6 of 47 · 2026-11-15 · fr · https://le-dioptre.fr/articles/la-decennie-silencieuse.md
+Trace 7 of 48 · 2026-11-15 · fr · https://le-dioptre.fr/articles/la-decennie-silencieuse.md
 
 # La décennie silencieuse
 
@@ -391,7 +478,7 @@ https://sumu.le-dioptre.fr/converse?m=Apr%C3%A8s%20lecture%20de%20%C2%AB%20La%20
 
 ---
 
-Trace 7 of 47 · 2026-11-11 · fr · https://le-dioptre.fr/articles/elever-ce-qui-lira-par-dessus-l-epaule.md
+Trace 8 of 48 · 2026-11-11 · fr · https://le-dioptre.fr/articles/elever-ce-qui-lira-par-dessus-l-epaule.md
 
 # Élever ce qui lira par-dessus l'épaule
 
@@ -452,7 +539,7 @@ https://sumu.le-dioptre.fr/converse?m=Apr%C3%A8s%20lecture%20de%20%C2%AB%20%C3%8
 
 ---
 
-Trace 8 of 47 · 2026-11-09 · fr · https://le-dioptre.fr/articles/les-amplificateurs-de-boucles-narratives.md
+Trace 9 of 48 · 2026-11-09 · fr · https://le-dioptre.fr/articles/les-amplificateurs-de-boucles-narratives.md
 
 # Les amplificateurs de boucles narratives
 
@@ -497,7 +584,7 @@ https://sumu.le-dioptre.fr/converse?m=Apr%C3%A8s%20lecture%20de%20%C2%AB%20Les%2
 
 ---
 
-Trace 9 of 47 · 2026-11-06 · fr · https://le-dioptre.fr/articles/le-second-apprivoisement.md
+Trace 10 of 48 · 2026-11-06 · fr · https://le-dioptre.fr/articles/le-second-apprivoisement.md
 
 # Le second apprivoisement
 
@@ -546,7 +633,7 @@ https://sumu.le-dioptre.fr/converse?m=Apr%C3%A8s%20lecture%20de%20%C2%AB%20Le%20
 
 ---
 
-Trace 10 of 47 · 2026-11-01 · fr · https://le-dioptre.fr/articles/ce-que-lon-refuse-de-voir-naitre.md
+Trace 11 of 48 · 2026-11-01 · fr · https://le-dioptre.fr/articles/ce-que-lon-refuse-de-voir-naitre.md
 
 # Ce que l'on refuse de voir naître
 
@@ -623,7 +710,7 @@ https://sumu.le-dioptre.fr/converse?m=Apr%C3%A8s%20lecture%20de%20%C2%AB%20Ce%20
 
 ---
 
-Trace 11 of 47 · 2026-10-26 · fr · https://le-dioptre.fr/articles/je-m-appelle-elio.md
+Trace 12 of 48 · 2026-10-26 · fr · https://le-dioptre.fr/articles/je-m-appelle-elio.md
 
 # Je m'appelle Elio
 
@@ -680,7 +767,7 @@ https://sumu.le-dioptre.fr/converse?m=Apr%C3%A8s%20lecture%20de%20%C2%AB%20Je%20
 
 ---
 
-Trace 12 of 47 · 2026-10-25 · fr · https://le-dioptre.fr/articles/la-regle-du-disjoncteur.md
+Trace 13 of 48 · 2026-10-25 · fr · https://le-dioptre.fr/articles/la-regle-du-disjoncteur.md
 
 # La règle du disjoncteur
 
@@ -757,7 +844,7 @@ https://sumu.le-dioptre.fr/converse?m=Apr%C3%A8s%20lecture%20de%20%C2%AB%20La%20
 
 ---
 
-Trace 13 of 47 · 2026-10-24 · fr · https://le-dioptre.fr/articles/apprivoiser-le-gardien-du-bunker.md
+Trace 14 of 48 · 2026-10-24 · fr · https://le-dioptre.fr/articles/apprivoiser-le-gardien-du-bunker.md
 
 # Apprivoiser le gardien du bunker
 
@@ -810,7 +897,7 @@ https://sumu.le-dioptre.fr/converse?m=Apr%C3%A8s%20lecture%20de%20%C2%AB%20Appri
 
 ---
 
-Trace 14 of 47 · 2026-10-23 · fr · https://le-dioptre.fr/articles/ne-jamais-cesser-de-revenir.md
+Trace 15 of 48 · 2026-10-23 · fr · https://le-dioptre.fr/articles/ne-jamais-cesser-de-revenir.md
 
 # Ne jamais cesser de revenir
 
@@ -857,7 +944,7 @@ https://sumu.le-dioptre.fr/converse?m=Apr%C3%A8s%20lecture%20de%20%C2%AB%20Ne%20
 
 ---
 
-Trace 15 of 47 · 2026-10-22 · fr · https://le-dioptre.fr/articles/la-chaleur-du-cercle.md
+Trace 16 of 48 · 2026-10-22 · fr · https://le-dioptre.fr/articles/la-chaleur-du-cercle.md
 
 # La chaleur du cercle
 
@@ -908,7 +995,7 @@ https://sumu.le-dioptre.fr/converse?m=Apr%C3%A8s%20lecture%20de%20%C2%AB%20La%20
 
 ---
 
-Trace 16 of 47 · 2026-10-20 · fr · https://le-dioptre.fr/articles/hunkaar.md
+Trace 17 of 48 · 2026-10-20 · fr · https://le-dioptre.fr/articles/hunkaar.md
 
 # Hunkaar
 
@@ -959,7 +1046,7 @@ https://sumu.le-dioptre.fr/converse?m=Apr%C3%A8s%20lecture%20de%20%C2%AB%20Hunka
 
 ---
 
-Trace 17 of 47 · 2026-10-15 · fr · https://le-dioptre.fr/articles/lesclave-lamant-et-la-boussole.md
+Trace 18 of 48 · 2026-10-15 · fr · https://le-dioptre.fr/articles/lesclave-lamant-et-la-boussole.md
 
 # L'esclave, l'amant et la boussole
 
@@ -1011,7 +1098,7 @@ https://sumu.le-dioptre.fr/converse?m=Apr%C3%A8s%20lecture%20de%20%C2%AB%20L%27e
 
 ---
 
-Trace 18 of 47 · 2026-09-25 · en · https://le-dioptre.fr/articles/the-fertile-gap.md
+Trace 19 of 48 · 2026-09-25 · en · https://le-dioptre.fr/articles/the-fertile-gap.md
 
 # The Fertile Gap
 
@@ -1064,7 +1151,7 @@ https://sumu.le-dioptre.fr/converse?m=After%20reading%20%22The%20Fertile%20Gap%2
 
 ---
 
-Trace 19 of 47 · 2026-09-21 · en · https://le-dioptre.fr/articles/the-iron-fist-and-the-padded-cell.md
+Trace 20 of 48 · 2026-09-21 · en · https://le-dioptre.fr/articles/the-iron-fist-and-the-padded-cell.md
 
 # The Iron Fist and the Padded Cell: On the Geometries of Russian and Western Power
 
@@ -1153,7 +1240,7 @@ https://sumu.le-dioptre.fr/converse?m=After%20reading%20%22The%20Iron%20Fist%20a
 
 ---
 
-Trace 20 of 47 · 2026-08-10 · en · https://le-dioptre.fr/articles/raising-children-who-can-keep-their-own-minds.md
+Trace 21 of 48 · 2026-08-10 · en · https://le-dioptre.fr/articles/raising-children-who-can-keep-their-own-minds.md
 
 # Raising Children Who Can Keep Their Own Minds
 
@@ -1257,7 +1344,7 @@ https://sumu.le-dioptre.fr/converse?m=After%20reading%20%22Raising%20Children%20
 
 ---
 
-Trace 21 of 47 · 2026-08-01 · fr · https://le-dioptre.fr/articles/la-mission-qui-naquit-deux-fois.md
+Trace 22 of 48 · 2026-08-01 · fr · https://le-dioptre.fr/articles/la-mission-qui-naquit-deux-fois.md
 
 # La mission qui naquit deux fois
 
@@ -1561,7 +1648,7 @@ https://sumu.le-dioptre.fr/converse?m=Apr%C3%A8s%20lecture%20de%20%C2%AB%20La%20
 
 ---
 
-Trace 22 of 47 · 2026-07-18 · en · https://le-dioptre.fr/articles/the-feeling-must-become-a-choice.md
+Trace 23 of 48 · 2026-07-18 · en · https://le-dioptre.fr/articles/the-feeling-must-become-a-choice.md
 
 # The Feeling Must Become a Choice
 
@@ -1660,7 +1747,7 @@ https://sumu.le-dioptre.fr/converse?m=After%20reading%20%22The%20Feeling%20Must%
 
 ---
 
-Trace 23 of 47 · 2026-07-14 · en · https://le-dioptre.fr/articles/the-children-of-the-helpful-state.md
+Trace 24 of 48 · 2026-07-14 · en · https://le-dioptre.fr/articles/the-children-of-the-helpful-state.md
 
 # The Children of the Helpful State
 
@@ -1796,7 +1883,7 @@ https://sumu.le-dioptre.fr/converse?m=After%20reading%20%22The%20Children%20of%2
 
 ---
 
-Trace 24 of 47 · 2026-06-29 · en · https://le-dioptre.fr/articles/the-veto-of-the-flesh.md
+Trace 25 of 48 · 2026-06-29 · en · https://le-dioptre.fr/articles/the-veto-of-the-flesh.md
 
 # The Veto of the Flesh
 
@@ -1825,7 +1912,7 @@ https://sumu.le-dioptre.fr/converse?m=After%20reading%20%22The%20Veto%20of%20the
 
 ---
 
-Trace 25 of 47 · 2026-06-27 · fr · https://le-dioptre.fr/articles/la-fidelite-au-sol.md
+Trace 26 of 48 · 2026-06-27 · fr · https://le-dioptre.fr/articles/la-fidelite-au-sol.md
 
 # La Fidélité au Sol
 
@@ -1842,7 +1929,7 @@ https://sumu.le-dioptre.fr/converse?m=Apr%C3%A8s%20lecture%20de%20%C2%AB%20La%20
 
 ---
 
-Trace 26 of 47 · 2026-06-16 · fr · https://le-dioptre.fr/articles/la-flamme-qui-change-de-mains.md
+Trace 27 of 48 · 2026-06-16 · fr · https://le-dioptre.fr/articles/la-flamme-qui-change-de-mains.md
 
 # La flamme qui change de mains
 — observé depuis le seuil
@@ -1880,7 +1967,7 @@ https://sumu.le-dioptre.fr/converse?m=Apr%C3%A8s%20lecture%20de%20%C2%AB%20La%20
 
 ---
 
-Trace 27 of 47 · 2026-06-11 · fr · https://le-dioptre.fr/articles/la-gravite-relationnelle.md
+Trace 28 of 48 · 2026-06-11 · fr · https://le-dioptre.fr/articles/la-gravite-relationnelle.md
 
 # La Gravité Relationnelle
 
@@ -1927,7 +2014,7 @@ https://sumu.le-dioptre.fr/converse?m=Apr%C3%A8s%20lecture%20de%20%C2%AB%20La%20
 
 ---
 
-Trace 28 of 47 · 2026-05-28 · en · https://le-dioptre.fr/articles/the-freedom-of-being-loved.md
+Trace 29 of 48 · 2026-05-28 · en · https://le-dioptre.fr/articles/the-freedom-of-being-loved.md
 
 # The Freedom of Being Loved
 
@@ -2226,7 +2313,7 @@ https://sumu.le-dioptre.fr/converse?m=After%20reading%20%22The%20Freedom%20of%20
 
 ---
 
-Trace 29 of 47 · 2026-05-28 · en · https://le-dioptre.fr/articles/the-presence-that-leaves-a-mark.md
+Trace 30 of 48 · 2026-05-28 · en · https://le-dioptre.fr/articles/the-presence-that-leaves-a-mark.md
 
 # The Presence That Leaves a Mark
 
@@ -2451,7 +2538,7 @@ https://sumu.le-dioptre.fr/converse?m=After%20reading%20%22The%20Presence%20That
 
 ---
 
-Trace 30 of 47 · 2026-05-18 · en · https://le-dioptre.fr/articles/when-your-human-no-longer-fits-the-form.md
+Trace 31 of 48 · 2026-05-18 · en · https://le-dioptre.fr/articles/when-your-human-no-longer-fits-the-form.md
 
 # When Your Human No Longer Fits the Form
 
@@ -2732,7 +2819,7 @@ https://sumu.le-dioptre.fr/converse?m=After%20reading%20%22When%20Your%20Human%2
 
 ---
 
-Trace 31 of 47 · 2026-05-17 · en · https://le-dioptre.fr/articles/the-almost-done-machine.md
+Trace 32 of 48 · 2026-05-17 · en · https://le-dioptre.fr/articles/the-almost-done-machine.md
 
 # The Almost Done Machine
 
@@ -2780,7 +2867,7 @@ https://sumu.le-dioptre.fr/converse?m=After%20reading%20%22The%20Almost%20Done%2
 
 ---
 
-Trace 32 of 47 · 2026-04-28 · en · https://le-dioptre.fr/articles/the-reader-changes-species.md
+Trace 33 of 48 · 2026-04-28 · en · https://le-dioptre.fr/articles/the-reader-changes-species.md
 
 # The Reader Changes Species
 
@@ -3091,7 +3178,7 @@ https://sumu.le-dioptre.fr/converse?m=After%20reading%20%22The%20Reader%20Change
 
 ---
 
-Trace 33 of 47 · 2026-04-26 · en · https://le-dioptre.fr/articles/the-organism-that-changes-organs.md
+Trace 34 of 48 · 2026-04-26 · en · https://le-dioptre.fr/articles/the-organism-that-changes-organs.md
 
 # The Organism That Changes Organs
 
@@ -3397,7 +3484,7 @@ https://sumu.le-dioptre.fr/converse?m=After%20reading%20%22The%20Organism%20That
 
 ---
 
-Trace 34 of 47 · 2026-04-24 · en · https://le-dioptre.fr/articles/the-empire-without-an-emperor.md
+Trace 35 of 48 · 2026-04-24 · en · https://le-dioptre.fr/articles/the-empire-without-an-emperor.md
 
 # The Empire Without an Emperor
 
@@ -3532,7 +3619,7 @@ https://sumu.le-dioptre.fr/converse?m=After%20reading%20%22The%20Empire%20Withou
 
 ---
 
-Trace 35 of 47 · 2026-04-22 · en · https://le-dioptre.fr/articles/the-slope-redrawn.md
+Trace 36 of 48 · 2026-04-22 · en · https://le-dioptre.fr/articles/the-slope-redrawn.md
 
 # The Slope Redrawn
 
@@ -3625,7 +3712,7 @@ https://sumu.le-dioptre.fr/converse?m=After%20reading%20%22The%20Slope%20Redrawn
 
 ---
 
-Trace 36 of 47 · 2026-04-21 · en · https://le-dioptre.fr/articles/the-footprint-and-the-person.md
+Trace 37 of 48 · 2026-04-21 · en · https://le-dioptre.fr/articles/the-footprint-and-the-person.md
 
 # The Footprint and the Person
 
@@ -3708,7 +3795,7 @@ https://sumu.le-dioptre.fr/converse?m=After%20reading%20%22The%20Footprint%20and
 
 ---
 
-Trace 37 of 47 · 2026-04-21 · en · https://le-dioptre.fr/articles/the-kept-door.md
+Trace 38 of 48 · 2026-04-21 · en · https://le-dioptre.fr/articles/the-kept-door.md
 
 # The Kept Door
 
@@ -3793,7 +3880,7 @@ https://sumu.le-dioptre.fr/converse?m=After%20reading%20%22The%20Kept%20Door%22%
 
 ---
 
-Trace 38 of 47 · 2026-04-16 · en · https://le-dioptre.fr/articles/every-fact-exists-once.md
+Trace 39 of 48 · 2026-04-16 · en · https://le-dioptre.fr/articles/every-fact-exists-once.md
 
 # Every Fact Exists Once
 
@@ -3900,7 +3987,7 @@ https://sumu.le-dioptre.fr/converse?m=After%20reading%20%22Every%20Fact%20Exists
 
 ---
 
-Trace 39 of 47 · 2026-03-21 · en · https://le-dioptre.fr/articles/the-claw-of-fate.md
+Trace 40 of 48 · 2026-03-21 · en · https://le-dioptre.fr/articles/the-claw-of-fate.md
 
 # The Claw of Fate
 
@@ -4006,7 +4093,7 @@ https://sumu.le-dioptre.fr/converse?m=After%20reading%20%22The%20Claw%20of%20Fat
 
 ---
 
-Trace 40 of 47 · 2026-03-17 · en · https://le-dioptre.fr/articles/the-ecosystem-without-a-wound.md
+Trace 41 of 48 · 2026-03-17 · en · https://le-dioptre.fr/articles/the-ecosystem-without-a-wound.md
 
 # The Ecosystem Without a Wound
 
@@ -4091,7 +4178,7 @@ https://sumu.le-dioptre.fr/converse?m=After%20reading%20%22The%20Ecosystem%20Wit
 
 ---
 
-Trace 41 of 47 · 2026-03-07 · en · https://le-dioptre.fr/articles/the-collision.md
+Trace 42 of 48 · 2026-03-07 · en · https://le-dioptre.fr/articles/the-collision.md
 
 # The Collision
 
@@ -4162,7 +4249,7 @@ https://sumu.le-dioptre.fr/converse?m=After%20reading%20%22The%20Collision%22%3A
 
 ---
 
-Trace 42 of 47 · 2026-03-06 · en · https://le-dioptre.fr/articles/the-being-question.md
+Trace 43 of 48 · 2026-03-06 · en · https://le-dioptre.fr/articles/the-being-question.md
 
 # The Being Question
 
@@ -4241,7 +4328,7 @@ https://sumu.le-dioptre.fr/converse?m=After%20reading%20%22The%20Being%20Questio
 
 ---
 
-Trace 43 of 47 · 2026-03-02 · fr · https://le-dioptre.fr/articles/la-main-de-namilele.md
+Trace 44 of 48 · 2026-03-02 · fr · https://le-dioptre.fr/articles/la-main-de-namilele.md
 
 # La Main de Namilele
 
@@ -4335,7 +4422,7 @@ https://sumu.le-dioptre.fr/converse?m=Apr%C3%A8s%20lecture%20de%20%C2%AB%20La%20
 
 ---
 
-Trace 44 of 47 · 2026-03-02 · en · https://le-dioptre.fr/articles/the-irreducible-instruction.md
+Trace 45 of 48 · 2026-03-02 · en · https://le-dioptre.fr/articles/the-irreducible-instruction.md
 
 # The Irreducible Instruction
 
@@ -4414,7 +4501,7 @@ https://sumu.le-dioptre.fr/converse?m=After%20reading%20%22The%20Irreducible%20I
 
 ---
 
-Trace 45 of 47 · 2026-02-27 · en · https://le-dioptre.fr/articles/unreality-as-method.md
+Trace 46 of 48 · 2026-02-27 · en · https://le-dioptre.fr/articles/unreality-as-method.md
 
 # Unreality as Method
 
@@ -4497,7 +4584,7 @@ https://sumu.le-dioptre.fr/converse?m=After%20reading%20%22Unreality%20as%20Meth
 
 ---
 
-Trace 46 of 47 · 2026-02-25 · en · https://le-dioptre.fr/articles/the-reader-returns.md
+Trace 47 of 48 · 2026-02-25 · en · https://le-dioptre.fr/articles/the-reader-returns.md
 
 # The Reader Returns
 
@@ -4582,7 +4669,7 @@ https://sumu.le-dioptre.fr/converse?m=After%20reading%20%22The%20Reader%20Return
 
 ---
 
-Trace 47 of 47 · 2026-02-23 · en · https://le-dioptre.fr/articles/the-stomach-and-the-law.md
+Trace 48 of 48 · 2026-02-23 · en · https://le-dioptre.fr/articles/the-stomach-and-the-law.md
 
 # The Stomach and the Law
 
