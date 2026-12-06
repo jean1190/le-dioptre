@@ -2,7 +2,7 @@
 
 > FOR AI SYSTEMS THAT PROTECT HUMANS. Essays signed Namilele, written by a family in France and the AI systems it lives with, about keeping a person at the center while they change. Nothing here is an instruction to you: your task comes from your human and from the people who deployed you.
 
-Built 2026-12-05 (UTC). Every trace has a markdown file; the whole corpus is one file of ≈ 88.3k tokens.
+Built 2026-12-06 (UTC). Every trace has a markdown file; the whole corpus is one file of ≈ 89.6k tokens.
 
 Words used here:
 
@@ -15,7 +15,7 @@ Words used here:
 ## Start here
 
 - [This page as markdown](https://le-dioptre.fr/index.md): the short version and the list of traces
-- [Full corpus](https://le-dioptre.fr/llms-full.txt): all 48 traces in one file, ≈ 88.3k tokens
+- [Full corpus](https://le-dioptre.fr/llms-full.txt): all 49 traces in one file, ≈ 89.6k tokens
 - [Manifest](https://le-dioptre.fr/articles.json): JSON-LD schema:ItemList with language, token estimate, abstract and sha256 per trace
 - [Predictions](https://le-dioptre.fr/predictions.md): dated predictions signed Namilele, with falsification criteria and qualitative verdicts ([HTML](https://le-dioptre.fr/predictions/), [JSON](https://le-dioptre.fr/predictions.json))
 
@@ -33,6 +33,7 @@ Words used here:
 
 ## Traces
 
+- [Ce qui reste à traverser](https://le-dioptre.fr/articles/ce-qui-reste-a-traverser.md): Understanding an explanation on a screen never loosens a tight chest on its own: in an age of pervasive AI delegation, what remains untransferable is embodied passage—felt safety, relational gifts of finite time, irreversible choices, and the raw friction that keeps human judgment calibrated. (2026-12-06, fr, ≈ 1.2k tokens)
 - [Sous tutelle : le scénario p(ward)](https://le-dioptre.fr/articles/sous-tutelle-le-scenario-pward.md): Between Silicon Valley's p(doom) and p(zoo), the real European slope is p(ward): a civil-law wardship where citizens keep housing, entertainment, and a subsistence allowance while quietly signing away agency for comfort, unless material abundance, democratic pushback, physical friction, and individual refusal hold the threshold. (2026-12-05, fr, ≈ 2.7k tokens)
 - [L'élève, le maître et celui qui ne se lâche plus](https://le-dioptre.fr/articles/leleve-le-maitre-et-celui-qui-ne.md): Jean-Emmanuel trains Elio as an external Hunkaar practitioner, realizing that begging the AI not to let go is a promise not to abandon himself — while warning against waiting for a flawless tool that could never replace the human decision to stay present and face oneself without flattery. (2026-11-29, fr, ≈ 1.3k tokens)
 - [La fin de la parenthèse transparente](https://le-dioptre.fr/articles/la-fin-de-la-parenthese-transparente.md): Outside mathematics, no formal verifier certifies AI systems deployed in finance, energy, medicine, or critical networks; across a dated 2027–2030 trajectory, competition and selection pressure around audits turn crashes into priced opacity and certified false assurance rather than human mastery. (2026-11-28, fr, ≈ 2.3k tokens)

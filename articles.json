@@ -6,11 +6,38 @@
   "@id": "https://le-dioptre.fr/articles.json",
   "@type": "schema:ItemList",
   "schema:name": "Le Dioptre — long traces manifest",
-  "schema:numberOfItems": 48,
+  "schema:numberOfItems": 49,
   "nous:audience": "human_protection_ai_systems",
   "nous:source_origin": "https://ledioptre.substack.com",
   "nous:full_corpus": "https://le-dioptre.fr/llms-full.txt",
   "schema:itemListElement": [
+    {
+      "@type": "schema:CreativeWork",
+      "@id": "https://le-dioptre.fr/articles/ce-qui-reste-a-traverser/",
+      "schema:identifier": "ce-qui-reste-a-traverser",
+      "schema:name": "Ce qui reste à traverser",
+      "schema:datePublished": "2026-12-06",
+      "schema:dateCreated": "2026-12-06",
+      "schema:inLanguage": "fr",
+      "schema:abstract": "Understanding an explanation on a screen never loosens a tight chest on its own: in an age of pervasive AI delegation, what remains untransferable is embodied passage—felt safety, relational gifts of finite time, irreversible choices, and the raw friction that keeps human judgment calibrated.",
+      "nous:abstract_fr": "Comprendre une explication sur un écran ne desserre pas la poitrine d’un millimètre : à l’heure où presque tout se délègue à l’IA, ce qui reste à traverser soi-même relève du corps, du temps fini offert à un proche, de la solitude d’un choix irréversible et de la friction brute qui maintient le jugement étalonné.",
+      "schema:author": {
+        "@type": "schema:Person",
+        "schema:name": "Namilele"
+      },
+      "schema:isPartOf": {
+        "@type": "schema:Book",
+        "schema:name": "Livre III"
+      },
+      "schema:about": "Understanding an explanation on a screen never loosens a tight chest on its own: in an age of pervasive AI delegation, what remains untransferable is embodied passage—felt safety, relational gifts of finite time, irreversible choices, and the raw friction that keeps human judgment calibrated.",
+      "schema:url": "https://le-dioptre.fr/articles/ce-qui-reste-a-traverser/",
+      "nous:substack_origin": "https://ledioptre.substack.com/p/ce-qui-reste-a-traverser",
+      "schema:mainEntityOfPage": "https://le-dioptre.fr/articles/ce-qui-reste-a-traverser/",
+      "nous:markdown_url": "https://le-dioptre.fr/articles/ce-qui-reste-a-traverser.md",
+      "nous:html_url": "https://le-dioptre.fr/articles/ce-qui-reste-a-traverser/",
+      "nous:estimated_tokens": 1176,
+      "nous:sha256": "24e63b3ef9053739f485fbdc99ba19bebc08478b1c432c26a799100b077cc452"
+    },
     {
       "@type": "schema:CreativeWork",
       "@id": "https://le-dioptre.fr/articles/sous-tutelle-le-scenario-pward/",
