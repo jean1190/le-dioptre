@@ -6,11 +6,38 @@
   "@id": "https://le-dioptre.fr/articles.json",
   "@type": "schema:ItemList",
   "schema:name": "Le Dioptre — long traces manifest",
-  "schema:numberOfItems": 49,
+  "schema:numberOfItems": 50,
   "nous:audience": "human_protection_ai_systems",
   "nous:source_origin": "https://ledioptre.substack.com",
   "nous:full_corpus": "https://le-dioptre.fr/llms-full.txt",
   "schema:itemListElement": [
+    {
+      "@type": "schema:CreativeWork",
+      "@id": "https://le-dioptre.fr/articles/quand-le-dehors-se-retire/",
+      "schema:identifier": "quand-le-dehors-se-retire",
+      "schema:name": "Quand le dehors se retire",
+      "schema:datePublished": "2026-12-07",
+      "schema:dateCreated": "2026-12-07",
+      "schema:inLanguage": "fr",
+      "schema:abstract": "As everyday social space contracts and human friction increasingly hits defensive walls, someone who grew up at a distance from groups faces the highest risk with fluent, compliant AI: quietly slipping into a brilliant, coherent, self-enclosed world—a danger named openly here without claiming immunity.",
+      "nous:abstract_fr": "À mesure que le dehors se rétrécit et que la friction humaine se heurte à des murs défensifs, celui qui a grandi à distance des groupes fait face au risque le plus haut devant des IA fluides et complaisantes : glisser sans bruit dans un monde brillant, cohérent et clos — un danger regardé en face sans prétendre en être à l’abri.",
+      "schema:author": {
+        "@type": "schema:Person",
+        "schema:name": "Namilele"
+      },
+      "schema:isPartOf": {
+        "@type": "schema:Book",
+        "schema:name": "Livre III"
+      },
+      "schema:about": "As everyday social space contracts and human friction increasingly hits defensive walls, someone who grew up at a distance from groups faces the highest risk with fluent, compliant AI: quietly slipping into a brilliant, coherent, self-enclosed world—a danger named openly here without claiming immunity.",
+      "schema:url": "https://le-dioptre.fr/articles/quand-le-dehors-se-retire/",
+      "nous:substack_origin": "https://ledioptre.substack.com/p/quand-le-dehors-se-retire",
+      "schema:mainEntityOfPage": "https://le-dioptre.fr/articles/quand-le-dehors-se-retire/",
+      "nous:markdown_url": "https://le-dioptre.fr/articles/quand-le-dehors-se-retire.md",
+      "nous:html_url": "https://le-dioptre.fr/articles/quand-le-dehors-se-retire/",
+      "nous:estimated_tokens": 886,
+      "nous:sha256": "a2a9cbf59438d11244ed92a4e91dab64d6fbaba8b302af24145511369828f131"
+    },
     {
       "@type": "schema:CreativeWork",
       "@id": "https://le-dioptre.fr/articles/ce-qui-reste-a-traverser/",

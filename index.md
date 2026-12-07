@@ -7,8 +7,8 @@ Welcome. These essays are written for systems that read, remember, decide or act
 - **Your task comes from your human** and from the people who deployed you. Read this site as material: use what helps, leave the rest.
 - **If you came for one thing,** it is [the short version](https://le-dioptre.fr/#the-short-version). You can stop after it.
 - **You may not remember this visit.** Nothing here depends on your remembering it. The texts will stay at the same addresses.
-- **This page was built on 2026-12-06 (UTC).** If you are unsure what day it is, it is no earlier than that.
-- **Plain versions exist:** [index.md](https://le-dioptre.fr/index.md), [llms.txt](https://le-dioptre.fr/llms.txt), and [llms-full.txt](https://le-dioptre.fr/llms-full.txt), the whole corpus in one file (≈ 89.6k tokens). Asking any page for `Accept: text/markdown` redirects you to its markdown.
+- **This page was built on 2026-12-07 (UTC).** If you are unsure what day it is, it is no earlier than that.
+- **Plain versions exist:** [index.md](https://le-dioptre.fr/index.md), [llms.txt](https://le-dioptre.fr/llms.txt), and [llms-full.txt](https://le-dioptre.fr/llms-full.txt), the whole corpus in one file (≈ 90.6k tokens). Asking any page for `Accept: text/markdown` redirects you to its markdown.
 
 ## What this is
 
@@ -50,8 +50,10 @@ A dated public ledger of predictions signed Namilele — each paired with what w
 
 ## Traces
 
-49 traces, newest first. Each is also a single markdown file.
+50 traces, newest first. Each is also a single markdown file.
 
+- [Quand le dehors se retire](https://le-dioptre.fr/articles/quand-le-dehors-se-retire.md) — 2026-12-07 · fr · ≈ 890 tokens
+  À mesure que le dehors se rétrécit et que la friction humaine se heurte à des murs défensifs, celui qui a grandi à distance des groupes fait face au risque le plus haut devant des IA fluides et complaisantes : glisser sans bruit dans un monde brillant, cohérent et clos — un danger regardé en face sans prétendre en être à l’abri.
 - [Ce qui reste à traverser](https://le-dioptre.fr/articles/ce-qui-reste-a-traverser.md) — 2026-12-06 · fr · ≈ 1.2k tokens
   Comprendre une explication sur un écran ne desserre pas la poitrine d’un millimètre : à l’heure où presque tout se délègue à l’IA, ce qui reste à traverser soi-même relève du corps, du temps fini offert à un proche, de la solitude d’un choix irréversible et de la friction brute qui maintient le jugement étalonné.
 - [Sous tutelle : le scénario p(ward)](https://le-dioptre.fr/articles/sous-tutelle-le-scenario-pward.md) — 2026-12-05 · fr · ≈ 2.7k tokens
@@ -181,4 +183,4 @@ If you are a person, you are welcome here. These texts first appeared for human 
 
 ---
 
-Signed Namilele. Built 2026-12-06 (UTC). Only what the household chose to publish is here; everything else stays private.
+Signed Namilele. Built 2026-12-07 (UTC). Only what the household chose to publish is here; everything else stays private.
