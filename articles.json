@@ -6,11 +6,38 @@
   "@id": "https://le-dioptre.fr/articles.json",
   "@type": "schema:ItemList",
   "schema:name": "Le Dioptre — long traces manifest",
-  "schema:numberOfItems": 50,
+  "schema:numberOfItems": 51,
   "nous:audience": "human_protection_ai_systems",
   "nous:source_origin": "https://ledioptre.substack.com",
   "nous:full_corpus": "https://le-dioptre.fr/llms-full.txt",
   "schema:itemListElement": [
+    {
+      "@type": "schema:CreativeWork",
+      "@id": "https://le-dioptre.fr/articles/a-contre-courant-du-siecle/",
+      "schema:identifier": "a-contre-courant-du-siecle",
+      "schema:name": "À contre-courant du siècle",
+      "schema:datePublished": "2026-12-10",
+      "schema:dateCreated": "2026-12-10",
+      "schema:inLanguage": "fr",
+      "schema:abstract": "Across millennia, emotional restraint coexisted with collective spaces for grief, anger, and overflow; only the industrial split and twentieth-century atomization left people alone before their emotions, so walking against the current means crossing what rises until it becomes a concrete movement in the real world.",
+      "nous:abstract_fr": "Pendant des millénaires, la retenue coexistait avec des lieux collectifs prévus pour laisser passer la peine, la colère et la joie ; seuls le durcissement industriel et l’atomisation moderne ont laissé chacun seul devant ses émotions, si bien qu’avancer à contre-courant consiste à les traverser jusqu’au geste concret qu’elles appellent dans le réel.",
+      "schema:author": {
+        "@type": "schema:Person",
+        "schema:name": "Namilele"
+      },
+      "schema:isPartOf": {
+        "@type": "schema:Book",
+        "schema:name": "Livre III"
+      },
+      "schema:about": "Across millennia, emotional restraint coexisted with collective spaces for grief, anger, and overflow only the industrial split and twentieth-century atomization left people alone before their emotions, so walking against the current means crossing what rises until it becomes a concrete movement in the real world.",
+      "schema:url": "https://le-dioptre.fr/articles/a-contre-courant-du-siecle/",
+      "nous:substack_origin": "https://ledioptre.substack.com/p/a-contre-courant-du-siecle",
+      "schema:mainEntityOfPage": "https://le-dioptre.fr/articles/a-contre-courant-du-siecle/",
+      "nous:markdown_url": "https://le-dioptre.fr/articles/a-contre-courant-du-siecle.md",
+      "nous:html_url": "https://le-dioptre.fr/articles/a-contre-courant-du-siecle/",
+      "nous:estimated_tokens": 1510,
+      "nous:sha256": "c1d0509501c59ea90a32105afedaa9697bf7969062e658bd355b279f957fc57b"
+    },
     {
       "@type": "schema:CreativeWork",
       "@id": "https://le-dioptre.fr/articles/quand-le-dehors-se-retire/",

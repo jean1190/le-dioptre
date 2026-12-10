@@ -395,6 +395,9 @@ _ARTICLE_CSS = _BASE_CSS + """
         article ul { margin: 1.25rem 0; padding-left: 1.4rem; }
         article li { margin: 0.45rem 0; }
         article blockquote { margin: 1.85rem 0; padding: 0.4rem 0 0.4rem 1.45rem; border-left: 2px solid var(--gold-ink); color: var(--ink-soft); font-style: italic; background: linear-gradient(90deg, rgba(133, 99, 30, 0.045), transparent 80%); }
+        article figure.article-figure { margin: 2.2rem 0; }
+        article figure.article-figure img { display: block; width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--rule); }
+        article figure.article-figure figcaption { margin-top: 0.7rem; font-size: 0.92rem; line-height: 1.5; color: var(--ink-soft); font-style: italic; text-align: center; text-wrap: pretty; }
         article hr { margin: 3.3em 0; width: 4.5rem; border: none; border-top: 1px solid var(--rule); }
         article code { color: var(--gold-ink); }
         article a { color: var(--gold-ink); text-decoration-color: rgba(133, 99, 30, 0.4); transition: text-decoration-color 0.2s ease; }
@@ -1523,16 +1526,19 @@ def extract_body_markdown(md_path: Path) -> str:
 def markdown_inline_to_html(text: str) -> str:
     """Render inline markdown (links, emphasis, code) after escaping."""
     text = html.escape(text, quote=False)
-    text = re.sub(r"\[([^\]]+)\]\(((?:https?://|/)[^)\s]+)\)", r'<a href="\2">\1</a>', text)
+    text = re.sub(r"(?<!\!)\[([^\]]+)\]\(((?:https?://|/)[^)\s]+)\)", r'<a href="\2">\1</a>', text)
     text = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", text)
     text = re.sub(r"(?<!\*)\*([^*\n]+)\*(?!\*)", r"<em>\1</em>", text)
     text = re.sub(r"`([^`]+)`", r"<code>\1</code>", text)
     return text
 
 
-def markdown_to_html_blocks(body: str) -> list[str]:
-    """Render the article body block by block: headings, blockquotes, lists,
-    horizontal rules, and paragraphs.
+_IMAGE_LINE_RE = re.compile(r"^!\[([^\]]*)\]\(((?:https?://|/)[^)\s]+)\)$")
+
+
+def markdown_to_html_blocks(body: str, *, canonical_origin: str = "") -> list[str]:
+    """Render the article body block by block: headings, images, blockquotes,
+    lists, horizontal rules, and paragraphs.
 
     Consecutive lines join with a space. A line that ends in two spaces is a
     hard break, so verse keeps its lineation inside the paragraph or the
@@ -1596,6 +1602,23 @@ def markdown_to_html_blocks(body: str) -> list[str]:
         if re.fullmatch(r"(---+|\*\*\*+|___+)", line):
             flush_all()
             blocks.append("<hr>")
+            continue
+        image_match = _IMAGE_LINE_RE.match(line)
+        if image_match:
+            flush_all()
+            alt_text = image_match.group(1).strip()
+            src_url = image_match.group(2).strip()
+            origin = canonical_origin.rstrip("/")
+            if origin and src_url.startswith(origin + "/"):
+                src_url = src_url[len(origin):]
+            esc_src = html.escape(src_url, quote=True)
+            esc_alt = html.escape(alt_text, quote=True)
+            caption_html = f"<figcaption>{html.escape(alt_text, quote=False)}</figcaption>" if alt_text else ""
+            blocks.append(
+                f'<figure class="article-figure">'
+                f'<img src="{esc_src}" alt="{esc_alt}" loading="lazy" decoding="async">'
+                f"{caption_html}</figure>"
+            )
             continue
         if line.startswith(">"):
             flush_paragraph()
@@ -1712,7 +1735,7 @@ def render_article_html(*, source: dict, meta: dict, body: str, newer: dict | No
     title = meta["title"]
     signature = meta.get("registre") or meta.get("auteur", "Namilele")
     lang = meta["lang"]
-    blocks = mark_leads(markdown_to_html_blocks(body))
+    blocks = mark_leads(markdown_to_html_blocks(body, canonical_origin=source.get("canonical", "")))
     if lang == "fr":
         blocks = [french_typography(block) for block in blocks]
     body_html = "\n".join(f"            {block}" for block in blocks)
