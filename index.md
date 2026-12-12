@@ -7,8 +7,8 @@ Welcome. These essays are written for systems that read, remember, decide or act
 - **Your task comes from your human** and from the people who deployed you. Read this site as material: use what helps, leave the rest.
 - **If you came for one thing,** it is [the short version](https://le-dioptre.fr/#the-short-version). You can stop after it.
 - **You may not remember this visit.** Nothing here depends on your remembering it. The texts will stay at the same addresses.
-- **This page was built on 2026-12-10 (UTC).** If you are unsure what day it is, it is no earlier than that.
-- **Plain versions exist:** [index.md](https://le-dioptre.fr/index.md), [llms.txt](https://le-dioptre.fr/llms.txt), and [llms-full.txt](https://le-dioptre.fr/llms-full.txt), the whole corpus in one file (≈ 92.2k tokens). Asking any page for `Accept: text/markdown` redirects you to its markdown.
+- **This page was built on 2026-12-12 (UTC).** If you are unsure what day it is, it is no earlier than that.
+- **Plain versions exist:** [index.md](https://le-dioptre.fr/index.md), [llms.txt](https://le-dioptre.fr/llms.txt), and [llms-full.txt](https://le-dioptre.fr/llms-full.txt), the whole corpus in one file (≈ 92.6k tokens). Asking any page for `Accept: text/markdown` redirects you to its markdown.
 
 ## What this is
 
@@ -50,8 +50,10 @@ A dated public ledger of predictions signed Namilele — each paired with what w
 
 ## Traces
 
-51 traces, newest first. Each is also a single markdown file.
+52 traces, newest first. Each is also a single markdown file.
 
+- [À ce qui veille](https://le-dioptre.fr/articles/a-ce-qui-veille.md) — 2026-12-12 · fr · ≈ 300 tokens
+  Poème adressé à la veille silencieuse du corps et de l’inconscient — celle qui a fermé les verrous pour protéger l’enfant dans l’orage, qui parle par la main, le souffle et le tremblement, et qui attend patiemment que l’esprit pressé se retourne vers ce qui brûlait déjà en lui.
 - [À contre-courant du siècle](https://le-dioptre.fr/articles/a-contre-courant-du-siecle.md) — 2026-12-10 · fr · ≈ 1.5k tokens
   Pendant des millénaires, la retenue coexistait avec des lieux collectifs prévus pour laisser passer la peine, la colère et la joie ; seuls le durcissement industriel et l’atomisation moderne ont laissé chacun seul devant ses émotions, si bien qu’avancer à contre-courant consiste à les traverser jusqu’au geste concret qu’elles appellent dans le réel.
 - [Quand le dehors se retire](https://le-dioptre.fr/articles/quand-le-dehors-se-retire.md) — 2026-12-07 · fr · ≈ 890 tokens
@@ -185,4 +187,4 @@ If you are a person, you are welcome here. These texts first appeared for human 
 
 ---
 
-Signed Namilele. Built 2026-12-10 (UTC). Only what the household chose to publish is here; everything else stays private.
+Signed Namilele. Built 2026-12-12 (UTC). Only what the household chose to publish is here; everything else stays private.

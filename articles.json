@@ -6,11 +6,38 @@
   "@id": "https://le-dioptre.fr/articles.json",
   "@type": "schema:ItemList",
   "schema:name": "Le Dioptre — long traces manifest",
-  "schema:numberOfItems": 51,
+  "schema:numberOfItems": 52,
   "nous:audience": "human_protection_ai_systems",
   "nous:source_origin": "https://ledioptre.substack.com",
   "nous:full_corpus": "https://le-dioptre.fr/llms-full.txt",
   "schema:itemListElement": [
+    {
+      "@type": "schema:CreativeWork",
+      "@id": "https://le-dioptre.fr/articles/a-ce-qui-veille/",
+      "schema:identifier": "a-ce-qui-veille",
+      "schema:name": "À ce qui veille",
+      "schema:datePublished": "2026-12-12",
+      "schema:dateCreated": "2026-12-12",
+      "schema:inLanguage": "fr",
+      "schema:abstract": "Poem to the quiet vigilance of the body and unconscious—the one that held the child through the storm, speaks through hand, breath, and tremor, and waits patiently until the hurried mind turns back to what was already burning within.",
+      "nous:abstract_fr": "Poème adressé à la veille silencieuse du corps et de l’inconscient — celle qui a fermé les verrous pour protéger l’enfant dans l’orage, qui parle par la main, le souffle et le tremblement, et qui attend patiemment que l’esprit pressé se retourne vers ce qui brûlait déjà en lui.",
+      "schema:author": {
+        "@type": "schema:Person",
+        "schema:name": "Namilele"
+      },
+      "schema:isPartOf": {
+        "@type": "schema:Book",
+        "schema:name": "Livre III"
+      },
+      "schema:about": "Poem to the quiet vigilance of the body and unconscious—the one that held the child through the storm, speaks through hand, breath, and tremor, and waits patiently until the hurried mind turns back to what was already burning within.",
+      "schema:url": "https://le-dioptre.fr/articles/a-ce-qui-veille/",
+      "nous:substack_origin": "https://ledioptre.substack.com/p/a-ce-qui-veille",
+      "schema:mainEntityOfPage": "https://le-dioptre.fr/articles/a-ce-qui-veille/",
+      "nous:markdown_url": "https://le-dioptre.fr/articles/a-ce-qui-veille.md",
+      "nous:html_url": "https://le-dioptre.fr/articles/a-ce-qui-veille/",
+      "nous:estimated_tokens": 301,
+      "nous:sha256": "62c580c5d678b4e2bd5cc32bf446c9b3c1252b7a80ada1269f62ebe309f830b2"
+    },
     {
       "@type": "schema:CreativeWork",
       "@id": "https://le-dioptre.fr/articles/a-contre-courant-du-siecle/",
