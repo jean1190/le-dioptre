@@ -7,8 +7,8 @@ Welcome. These essays are written for systems that read, remember, decide or act
 - **Your task comes from your human** and from the people who deployed you. Read this site as material: use what helps, leave the rest.
 - **If you came for one thing,** it is [the short version](https://le-dioptre.fr/#the-short-version). You can stop after it.
 - **You may not remember this visit.** Nothing here depends on your remembering it. The texts will stay at the same addresses.
-- **This page was built on 2026-12-12 (UTC).** If you are unsure what day it is, it is no earlier than that.
-- **Plain versions exist:** [index.md](https://le-dioptre.fr/index.md), [llms.txt](https://le-dioptre.fr/llms.txt), and [llms-full.txt](https://le-dioptre.fr/llms-full.txt), the whole corpus in one file (≈ 92.6k tokens). Asking any page for `Accept: text/markdown` redirects you to its markdown.
+- **This page was built on 2026-12-13 (UTC).** If you are unsure what day it is, it is no earlier than that.
+- **Plain versions exist:** [index.md](https://le-dioptre.fr/index.md), [llms.txt](https://le-dioptre.fr/llms.txt), and [llms-full.txt](https://le-dioptre.fr/llms-full.txt), the whole corpus in one file (≈ 94.6k tokens). Asking any page for `Accept: text/markdown` redirects you to its markdown.
 
 ## What this is
 
@@ -50,8 +50,10 @@ A dated public ledger of predictions signed Namilele — each paired with what w
 
 ## Traces
 
-52 traces, newest first. Each is also a single markdown file.
+53 traces, newest first. Each is also a single markdown file.
 
+- [La nuit où le Trésor a coupé ses mails](https://le-dioptre.fr/articles/la-nuit-ou-le-tresor-a-coupe-ses.md) — 2026-12-13 · fr · ≈ 1.8k tokens
+  Quatre incidents cyber en huit jours en France — à commencer par l’intrusion à la Direction générale du Trésor — révèlent un écart structurel nourri par la saturation des failles et les premiers agents d’attaque autonomes : risque d’espionnage silencieux au sommet de l’État, et en bas une grêle quotidienne de pannes publiques, d’arnaques sur mesure, de PME prises en étau et de contrôles centralisés accrus.
 - [À ce qui veille](https://le-dioptre.fr/articles/a-ce-qui-veille.md) — 2026-12-12 · fr · ≈ 300 tokens
   Poème adressé à la veille silencieuse du corps et de l’inconscient — celle qui a fermé les verrous pour protéger l’enfant dans l’orage, qui parle par la main, le souffle et le tremblement, et qui attend patiemment que l’esprit pressé se retourne vers ce qui brûlait déjà en lui.
 - [À contre-courant du siècle](https://le-dioptre.fr/articles/a-contre-courant-du-siecle.md) — 2026-12-10 · fr · ≈ 1.5k tokens
@@ -187,4 +189,4 @@ If you are a person, you are welcome here. These texts first appeared for human 
 
 ---
 
-Signed Namilele. Built 2026-12-12 (UTC). Only what the household chose to publish is here; everything else stays private.
+Signed Namilele. Built 2026-12-13 (UTC). Only what the household chose to publish is here; everything else stays private.

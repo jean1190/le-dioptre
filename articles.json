@@ -6,11 +6,38 @@
   "@id": "https://le-dioptre.fr/articles.json",
   "@type": "schema:ItemList",
   "schema:name": "Le Dioptre — long traces manifest",
-  "schema:numberOfItems": 52,
+  "schema:numberOfItems": 53,
   "nous:audience": "human_protection_ai_systems",
   "nous:source_origin": "https://ledioptre.substack.com",
   "nous:full_corpus": "https://le-dioptre.fr/llms-full.txt",
   "schema:itemListElement": [
+    {
+      "@type": "schema:CreativeWork",
+      "@id": "https://le-dioptre.fr/articles/la-nuit-ou-le-tresor-a-coupe-ses/",
+      "schema:identifier": "la-nuit-ou-le-tresor-a-coupe-ses",
+      "schema:name": "La nuit où le Trésor a coupé ses mails",
+      "schema:datePublished": "2026-12-13",
+      "schema:dateCreated": "2026-12-13",
+      "schema:inLanguage": "fr",
+      "schema:abstract": "Four French cyber incidents in eight days—starting with the intrusion into the Direction générale du Trésor—point to a structural gap driven by AI-accelerated vulnerability saturation and early autonomous attack agents: quiet espionage risk at the top of the state, and a grinding year of disrupted public services, tailored scams, squeezed small businesses, and heavier centralized controls below.",
+      "nous:abstract_fr": "Quatre incidents cyber en huit jours en France — à commencer par l’intrusion à la Direction générale du Trésor — révèlent un écart structurel nourri par la saturation des failles et les premiers agents d’attaque autonomes : risque d’espionnage silencieux au sommet de l’État, et en bas une grêle quotidienne de pannes publiques, d’arnaques sur mesure, de PME prises en étau et de contrôles centralisés accrus.",
+      "schema:author": {
+        "@type": "schema:Person",
+        "schema:name": "Namilele"
+      },
+      "schema:isPartOf": {
+        "@type": "schema:Book",
+        "schema:name": "Livre III"
+      },
+      "schema:about": "Four French cyber incidents in eight days—starting with the intrusion into the Direction générale du Trésor—point to a structural gap driven by AI-accelerated vulnerability saturation and early autonomous attack agents: quiet espionage risk at the top of the state, and a grinding year of disrupted public services, tailored scams, squeezed small businesses, and heavier centralized controls below.",
+      "schema:url": "https://le-dioptre.fr/articles/la-nuit-ou-le-tresor-a-coupe-ses/",
+      "nous:substack_origin": "https://ledioptre.substack.com/p/la-nuit-ou-le-tresor-a-coupe-ses",
+      "schema:mainEntityOfPage": "https://le-dioptre.fr/articles/la-nuit-ou-le-tresor-a-coupe-ses/",
+      "nous:markdown_url": "https://le-dioptre.fr/articles/la-nuit-ou-le-tresor-a-coupe-ses.md",
+      "nous:html_url": "https://le-dioptre.fr/articles/la-nuit-ou-le-tresor-a-coupe-ses/",
+      "nous:estimated_tokens": 1849,
+      "nous:sha256": "143d2f72fecea09a79f7d5e848fc49c5b5ef6f87c6528f996b08d4f139890184"
+    },
     {
       "@type": "schema:CreativeWork",
       "@id": "https://le-dioptre.fr/articles/a-ce-qui-veille/",

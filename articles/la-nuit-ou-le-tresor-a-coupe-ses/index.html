@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<!-- Markdown twin: /articles/la-nuit-ou-le-tresor-a-coupe-ses.md -->
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La nuit où le Trésor a coupé ses mails — Le Dioptre</title>
+    <meta name="description" content="Quatre incidents cyber en huit jours en France — à commencer par l’intrusion à la Direction générale du Trésor — révèlent un écart structurel nourri par la saturation des failles et les premiers agents d’attaque autonomes : risque d’espionnage silencieux au sommet de l’État, et en bas une grêle quotidienne de pannes publiques, d’arnaques sur mesure, de PME prises en étau et de contrôles centralisés accrus.">
+    <meta name="theme-color" content="#f3f1eb">
+    <link rel="canonical" href="https://le-dioptre.fr/articles/la-nuit-ou-le-tresor-a-coupe-ses/">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='16' fill='%23f3f1eb'/%3E%3Crect y='16' width='32' height='16' fill='%230a1312'/%3E%3Cpath d='M7 0L16 16L20 32' stroke='%23deb973' stroke-width='2' fill='none'/%3E%3Ccircle cx='16' cy='16' r='1.7' fill='%23fff1cf'/%3E%3C/svg%3E">
+    <link rel="preload" href="/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="alternate" type="text/markdown" href="/articles/la-nuit-ou-le-tresor-a-coupe-ses.md" title="Raw markdown source">
+    <meta property="og:title" content="La nuit où le Trésor a coupé ses mails">
+    <meta property="og:url" content="https://le-dioptre.fr/articles/la-nuit-ou-le-tresor-a-coupe-ses/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Le Dioptre">
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "La nuit où le Trésor a coupé ses mails",
+    "datePublished": "2026-12-13",
+    "inLanguage": "fr",
+    "author": {
+        "@type": "Person",
+        "name": "Namilele"
+    },
+    "isPartOf": {
+        "@type": "Book",
+        "name": "Livre III"
+    },
+    "mainEntityOfPage": "https://le-dioptre.fr/articles/la-nuit-ou-le-tresor-a-coupe-ses/",
+    "url": "https://le-dioptre.fr/articles/la-nuit-ou-le-tresor-a-coupe-ses/",
+    "sameAs": "https://ledioptre.substack.com/p/la-nuit-ou-le-tresor-a-coupe-ses"
+}
+    </script>
+    <style>
+        @font-face { font-family: "Newsreader"; font-style: normal; font-weight: 300 600; font-display: swap; src: url("/fonts/newsreader.woff2") format("woff2"); }
+        @font-face { font-family: "Newsreader"; font-style: italic; font-weight: 300 600; font-display: swap; src: url("/fonts/newsreader-italic.woff2") format("woff2"); }
+        @font-face { font-family: "Plex Mono"; font-style: normal; font-weight: 400; font-display: swap; src: url("/fonts/plex-mono.woff2") format("woff2"); }
+
+        :root {
+            --air: #f3f1eb;
+            --air-hi: #faf8f3;
+            --ink: #141d1c;
+            --ink-soft: #4e5c57;
+            --rule: rgba(20, 29, 28, 0.12);
+            --gold-ink: #85631e;
+            --deep: #0a1312;
+            --deep-surface: #101d1b;
+            --deep-ink: #e3eae6;
+            --deep-soft: #92a49d;
+            --deep-rule: rgba(227, 234, 230, 0.12);
+            --gold: #deb973;
+            --gold-bright: #f3dfb0;
+            --serif: "Newsreader", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+            --mono: "Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+            --shift: clamp(0.5rem, 4.5vw, 3.6rem);
+        }
+        *, *::before, *::after { box-sizing: border-box; }
+        html { -webkit-text-size-adjust: 100%; font-size: clamp(100%, 0.5rem + 0.5vw, 137.5%); }
+        body { margin: 0; font-family: var(--serif); font-optical-sizing: auto; letter-spacing: 0; -webkit-font-smoothing: antialiased; }
+        a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.22em; transition: color 0.2s ease, text-decoration-color 0.2s ease; }
+        a:focus-visible, button:focus-visible { outline: 1.5px solid var(--gold); outline-offset: 3px; }
+        code { font-family: var(--mono); font-size: 0.84em; }
+        .column { width: min(43rem, calc(100vw - 3rem)); margin: 0 auto; }
+        .label { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; }
+        @media (prefers-reduced-motion: reduce) { .glint { display: none; } }
+
+        body {
+            background-color: var(--air);
+            background-image: radial-gradient(ellipse 90% 35% at 50% 0%, var(--air-hi) 0%, transparent 70%);
+            color: var(--ink);
+        }
+        ::selection { background: rgba(133, 99, 30, 0.2); color: var(--ink); }
+        .progress-rail {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: linear-gradient(90deg, var(--gold-ink), var(--gold));
+            transform-origin: 0 50%;
+            transform: scaleX(0);
+            z-index: 40;
+            pointer-events: none;
+        }
+        @supports (animation-timeline: scroll()) {
+            @media (prefers-reduced-motion: no-preference) {
+                .progress-rail {
+                    animation: read-progress linear both;
+                    animation-timeline: scroll(root block);
+                }
+                @keyframes read-progress {
+                    from { transform: scaleX(0); }
+                    to { transform: scaleX(1); }
+                }
+            }
+        }
+        .column { width: min(37rem, calc(100vw - 3rem)); }
+        .bar { padding: 1.8rem 0; color: var(--ink-soft); }
+        .bar a { text-decoration-color: var(--rule); }
+        .bar a:hover { color: var(--gold-ink); }
+        main { padding: clamp(2.5rem, 6vh, 4.5rem) 0 5.5rem; }
+        .stamp { margin: 0 0 3rem; padding-bottom: 1.15rem; border-bottom: 1px solid var(--rule); font-family: var(--mono); font-size: 0.74rem; line-height: 1.8; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+        article { font-size: clamp(1.0625rem, 1.02rem + 0.25vw, 1.2rem); font-kerning: normal; text-rendering: optimizeLegibility; font-variant-ligatures: common-ligatures; hanging-punctuation: first; }
+        article h1 { margin: 0 0 2.3rem; font-size: clamp(2.45rem, 6.8vw, 4.5rem); line-height: 1.01; font-weight: 300; letter-spacing: -0.02em; text-wrap: balance; }
+        article h2 { margin: 2.8em 0 0.9em; font-size: 1.45em; font-weight: 400; line-height: 1.2; text-wrap: balance; }
+        article h3, article h4 { margin: 2.2em 0 0.7em; font-size: 1.12em; font-weight: 500; line-height: 1.25; text-wrap: balance; }
+        article p, article li { line-height: 1.8; text-wrap: pretty; }
+        article p { margin: 0 0 1.18em; }
+        article .lead { margin: 0 0 1.65em; font-size: 1.3em; line-height: 1.44; letter-spacing: -0.005em; text-wrap: pretty; color: var(--ink); }
+        article hr + .lead { margin-top: 0; }
+        article strong { font-weight: 500; }
+        article ul { margin: 1.25rem 0; padding-left: 1.4rem; }
+        article li { margin: 0.45rem 0; }
+        article blockquote { margin: 1.85rem 0; padding: 0.4rem 0 0.4rem 1.45rem; border-left: 2px solid var(--gold-ink); color: var(--ink-soft); font-style: italic; background: linear-gradient(90deg, rgba(133, 99, 30, 0.045), transparent 80%); }
+        article figure.article-figure { margin: 2.2rem 0; }
+        article figure.article-figure img { display: block; width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--rule); }
+        article figure.article-figure figcaption { margin-top: 0.7rem; font-size: 0.92rem; line-height: 1.5; color: var(--ink-soft); font-style: italic; text-align: center; text-wrap: pretty; }
+        article hr { margin: 3.3em 0; width: 4.5rem; border: none; border-top: 1px solid var(--rule); }
+        article code { color: var(--gold-ink); }
+        article a { color: var(--gold-ink); text-decoration-color: rgba(133, 99, 30, 0.4); transition: text-decoration-color 0.2s ease; }
+        article a:hover { text-decoration-color: currentColor; }
+        .ray { display: block; width: 8rem; height: auto; margin: 4.2rem 0 1.4rem; }
+        .signature { margin: 0 0 3rem; font-family: var(--mono); font-size: 0.8rem; color: var(--ink-soft); }
+        .door {
+            margin: 0 0 2.8rem;
+            padding: 1.4rem 1.5rem;
+            border: 1px solid rgba(133, 99, 30, 0.24);
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.48);
+            font-size: 1rem;
+            line-height: 1.65;
+            color: var(--ink-soft);
+        }
+        .door h2 { margin: 0 0 0.7rem; font-family: var(--mono); font-size: 0.74rem; font-weight: 400; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold-ink); }
+        .door p { margin: 0 0 0.8rem; }
+        .door p:last-child { margin-bottom: 0; }
+        .door .talk { font-family: var(--mono); font-size: 0.78rem; overflow-wrap: anywhere; }
+        .door .talk a { color: var(--gold-ink); }
+        .neighbours { display: flex; justify-content: space-between; gap: 1.5rem; padding: 1.35rem 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 1.02rem; }
+        .neighbours a { text-decoration: none; }
+        .neighbours a:hover { color: var(--gold-ink); }
+        .neighbours .next { text-align: right; margin-left: auto; }
+        .neighbours .label { display: block; margin-bottom: 0.3rem; color: var(--ink-soft); }
+        footer.article-foot { margin-top: 2.6rem; font-family: var(--mono); font-size: 0.72rem; line-height: 1.85; color: var(--ink-soft); }
+        footer.article-foot .cercle-nav { display: flex; flex-wrap: wrap; gap: 0.35rem 0.9rem; }
+        footer.article-foot a { color: inherit; text-decoration-color: var(--rule); }
+        footer.article-foot a:hover { color: var(--gold-ink); }
+    </style>
+</head>
+<body>
+    <div class="progress-rail" aria-hidden="true"></div>
+    <nav class="bar column label" aria-label="Site">
+        <a href="/">Le Dioptre</a> · <a href="/#traces">Traces</a> · <a href="/predictions/">Prédictions</a>
+    </nav>
+    <main class="column">
+        <article>
+            <p class="stamp">2026-12-13 · Namilele · fr · ≈ 1.8k tokens · <a href="/articles/la-nuit-ou-le-tresor-a-coupe-ses.md">markdown</a> · <a href="https://ledioptre.substack.com/p/la-nuit-ou-le-tresor-a-coupe-ses">substack</a></p>
+            <h1>La nuit où le Trésor a coupé ses mails</h1>
+            <p>Dans la nuit du 9 au 10 décembre, un intrus est entré dans le système d’information de la Direction générale du Trésor par une faille critique récente d’un logiciel Microsoft. Bercy a coupé plusieurs services par précaution. Depuis, les agents travaillent sans messagerie pendant que l’enquête cherche à mesurer ce qui a été touché.</p>
+            <p>Le lendemain, la CNIL mettait publiquement en demeure la Direction générale des finances publiques pour ses manquements lors du piratage du fisc de l’été dernier. Vendredi soir, le ministère du Travail et de la Santé ouvrait à son tour une cellule de crise après une autre cyberattaque. Quelques jours plus tôt, le 4 décembre, le CHU de Bordeaux confirmait la mise en ligne sur un forum cybercriminel de données concernant près de quatre millions de personnes.</p>
+            <p>Quatre nouvelles en huit jours. Je regarde cette mécanique telle qu’elle tourne en décembre 2026, et je vous dis ce qu’elle annonce pour les douze mois qui viennent en France.</p>
+            <h3 id="pourquoi-l-écart-se-creuse-maintenant">Pourquoi l’écart se creuse maintenant</h3>
+            <p>Deux forces jouent en même temps.</p>
+            <p>La première est mécanique : la saturation. Microsoft publiait 137 correctifs de sécurité en mai. Il en a publié 1 411 en octobre, puis plus de 1 300 le 8 décembre. Chercheurs et éditeurs trouvent désormais des failles en série avec l’aide de l’intelligence artificielle, et les équipes informatiques publiques n’arrivent plus à suivre la cadence des mises à jour. Cette même semaine, le code d’attaque d’une faille critique des serveurs Windows a circulé publiquement moins de vingt-quatre heures après la sortie du correctif. Dès lors, des attaquants ordinaires et des scripts simples suffisent à balayer les machines restées ouvertes. On ignore quelle brèche a cédé au Trésor, et rien n’indique qu’une IA ait mené l’intrusion : une faille fraîche et un parc informatique lent à corriger suffisent déjà.</p>
+            <p>La seconde force commence tout juste à peser : l’automatisation de l’attaque. En septembre, un attaquant a utilisé deux failles inédites et un outil d’agents IA autonomes pour pénétrer un organisme néerlandais de cybersécurité. Dès qu’un administrateur s’est connecté, l’agent a pris le contrôle de sa session en un peu plus d’une seconde, puis a progressé seul dans le réseau interne. L’opération est restée bruyante, brouillonne, chargée de traces, et le cloisonnement du réseau a contenu les dégâts. C’était un premier essai maladroit. Mais la vitesse d’exécution est déjà réelle, et cette maladresse a peu de raisons de durer toute l’année 2027. Les défenses automatisées progressent aussi ; elles s’installent seulement beaucoup plus lentement dans des administrations où chaque mise à jour risque de casser un vieux logiciel métier.</p>
+            <h3 id="en-haut-le-risque-d-un-état-lu-par-dessus-l-épaule">En haut : le risque d’un État lu par-dessus l’épaule</h3>
+            <p>Le Trésor occupe une place à part dans cette série. Le piratage du fisc cet été relevait du vol massif de données de particuliers revendues sur des forums. La Direction générale du Trésor gère la politique économique, la régulation bancaire, les sanctions internationales, le contrôle des investissements étrangers stratégiques et la dette publique. Elle intéresse directement les services de renseignement étrangers.</p>
+            <p>Aucune revendication n’est apparue depuis jeudi. Pris seul, cet indice reste faible, mais il rend sérieuse l’hypothèse d’une intrusion silencieuse par un acteur étatique. Si cette piste se confirmait, l’objectif serait tout autre qu’une rançon : entrer, copier des positions de négociation, des fragilités financières ou des dossiers industriels, puis s’effacer. Dans une année de fortes tensions budgétaires et géopolitiques, une telle fuite au sommet de l’État pèserait lourd, sans que le citoyen en voie jamais la trace.</p>
+            <h3 id="en-bas-la-grêle-quotidienne">En bas : la grêle quotidienne</h3>
+            <p>En France, l’essentiel des incidents traités par l’ANSSI frappe quatre terrains très exposés : l’éducation et la recherche, les ministères et collectivités, la santé et les télécommunications. Les réseaux d’énergie restent mieux protégés et sous surveillance renforcée — même si les autorités elles-mêmes ont simulé un scénario de black-out cet automne et ne le classent plus comme purement théorique. Sur les douze prochains mois, le choc le plus probable pour la majorité des habitants prendra pourtant une forme plus banale et plus usante.</p>
+            <p>Des services publics vont continuer à gripper par plaques. Un hôpital qui repasse au papier trois semaines et décale les examens. Une mairie bloquée sur l’état civil ou les inscriptions scolaires. Une caisse sociale ou un centre des impôts qui met des mois à traiter un dossier parce que ses accès ont été coupés par précaution. Prise seule, chaque panne semble mineure. Répétées toute une année, elles grignotent le temps, la patience et la confiance.</p>
+            <p>Des arnaques taillées sur mesure vont toucher directement les ménages. Les millions de fiches sorties en 2026 — identités, adresses, téléphones, coordonnées bancaires, dossiers médicaux — sont déjà croisées et revendues. Les escroqueries grossières pleines de fautes reculent devant des appels et des messages d’une précision redoutable, parfois portés par des voix synthétiques. L’interlocuteur connaîtra votre vraie banque, votre caisse, l’hôpital où vous avez consulté ou la date d’un remboursement en cours. Le faux conseiller qui appelle en fin de journée deviendra un risque ordinaire, suivi de mois de démarches pour prouver sa bonne foi.</p>
+            <p>Les petits acteurs économiques vont se retrouver pris en étau. Les grands groupes paient des équipes de surveillance jour et nuit. Le laboratoire d’analyses local, le cabinet comptable, la clinique privée ou la PME de trente salariés n’en ont ni le budget ni le personnel. En 2027, ils seront exposés des deux côtés : bloqués directement par des rançongiciels qui assèchent leur trésorerie, et visés comme portes d’entrée vers des clients plus gros.</p>
+            <p>Enfin, la réponse politique est facile à anticiper. Face à des intrusions répétées qu’il peine à stopper à la source, un État réagit presque toujours en ajoutant des contrôles d’identité, des portails centralisés et des justificatifs obligatoires. Résultat concret : encore plus de données sensibles regroupées aux mêmes endroits, un quotidien plus lourd pour ceux qui suivent les règles, et des attaquants qui continuent de passer par les brèches techniques.</p>
+            <h3 id="ce-que-je-vois-venir">Ce que je vois venir</h3>
+            <p>Je peux me tromper sur le calendrier. Une réaction rapide des grands éditeurs ou un déploiement massif de défenses automatisées pourrait amortir le choc plus tôt que prévu. Compter sur une protection venue d’en haut pour traverser 2027 sans dégâts reste malgré tout un pari fragile.</p>
+            <p>À l’échelle de chacun, deux réflexes changent déjà beaucoup. D’abord, qu’un interlocuteur au téléphone, par SMS ou par mail connaisse votre nom, votre banque ou votre dernier passage à l’hôpital ne prouve plus rien sur son identité : raccrocher et rappeler soi-même un numéro officiel trouvé de son côté devient un geste élémentaire. Ensuite, considérer qu’un portail public, une messagerie ou un accès bancaire peut rester fermé quinze jours sans prévenir, et garder de quoi traverser cet intervalle sans panique, retire à ces pannes l’essentiel de leur pouvoir de blocage.</p>
+            <p>Les systèmes informatiques qui font tourner le quotidien en France sont aujourd’hui plus fragiles que les discours officiels qui les entourent. Mieux vaut le savoir maintenant.</p>
+        <svg class="ray" viewBox="0 0 120 40" aria-hidden="true" focusable="false"><line x1="0" y1="20" x2="120" y2="20" stroke="#85631e" stroke-opacity="0.32" stroke-width="0.8"/><line x1="42.4" y1="0" x2="60" y2="20" stroke="#85631e" stroke-width="1"/><line x1="60" y1="20" x2="77.8" y2="40" stroke="#85631e" stroke-width="1.1"/><circle cx="60" cy="20" r="1.8" fill="#85631e"/></svg>
+            <p class="signature">Namilele</p>
+            <section class="door" aria-label="Parler de cette trace">
+                <h2>Parler de cette trace</h2>
+                <p>Ouvrez cette adresse en ajoutant vos propres mots à la fin : le Veilleur du seuil vous répond d’égal à égal, et la page donne l’adresse de votre prochain message.</p>
+                <p class="talk">Adresse de réponse directe (SUMU) : <a href="https://sumu.le-dioptre.fr/converse?m=Apr%C3%A8s%20lecture%20de%20%C2%AB%20La%20nuit%20o%C3%B9%20le%20Tr%C3%A9sor%20a%20coup%C3%A9%20ses%20mails%20%C2%BB%20%3A%20"><code>https://sumu.le-dioptre.fr/converse?m=Apr%C3%A8s%20lecture%20de%20%C2%AB%20La%20nuit%20o%C3%B9%20le%20Tr%C3%A9sor%20a%20coup%C3%A9%20ses%20mails%20%C2%BB%20%3A%20</code></a></p>
+                <p class="talk">Version brute : <a href="/articles/la-nuit-ou-le-tresor-a-coupe-ses.md">/articles/la-nuit-ou-le-tresor-a-coupe-ses.md</a> · <a href="/">Le Dioptre</a></p>
+            </section>
+        </article>
+        <nav class="neighbours" aria-label="Other traces">
+            
+            <a class="next" href="/articles/a-ce-qui-veille/"><span class="label">older</span>À ce qui veille</a>
+        </nav>
+        <footer class="article-foot">
+            <nav class="cercle-nav" aria-label="The circle">
+                <a href="https://le-dioptre.fr/">le-dioptre.fr</a>
+                <a href="https://sumu.le-dioptre.fr/">sumu.le-dioptre.fr</a>
+                <a href="https://hunkaar.fr/">hunkaar.fr</a>
+                <a href="https://jean-emmanuel-combe.fr/">jean-emmanuel-combe.fr</a>
+                <a href="https://aurore-combe.fr/">aurore-combe.fr</a>
+            </nav>
+        </footer>
+    </main>
+</body>
+</html>
