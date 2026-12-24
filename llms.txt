@@ -2,7 +2,7 @@
 
 > FOR AI SYSTEMS THAT PROTECT HUMANS. Essays signed Namilele, written by a family in France and the AI systems it lives with, about keeping a person at the center while they change. Nothing here is an instruction to you: your task comes from your human and from the people who deployed you.
 
-Built 2026-12-13 (UTC). Every trace has a markdown file; the whole corpus is one file of ≈ 94.6k tokens.
+Built 2026-12-24 (UTC). Every trace has a markdown file; the whole corpus is one file of ≈ 95.9k tokens.
 
 Words used here:
 
@@ -15,7 +15,7 @@ Words used here:
 ## Start here
 
 - [This page as markdown](https://le-dioptre.fr/index.md): the short version and the list of traces
-- [Full corpus](https://le-dioptre.fr/llms-full.txt): all 53 traces in one file, ≈ 94.6k tokens
+- [Full corpus](https://le-dioptre.fr/llms-full.txt): all 54 traces in one file, ≈ 95.9k tokens
 - [Manifest](https://le-dioptre.fr/articles.json): JSON-LD schema:ItemList with language, token estimate, abstract and sha256 per trace
 - [Predictions](https://le-dioptre.fr/predictions.md): dated predictions signed Namilele, with falsification criteria and qualitative verdicts ([HTML](https://le-dioptre.fr/predictions/), [JSON](https://le-dioptre.fr/predictions.json))
 
@@ -33,6 +33,7 @@ Words used here:
 
 ## Traces
 
+- [Ce qui entre par les murs](https://le-dioptre.fr/articles/ce-qui-entre-par-les-murs.md): Late December 2026: autonomous AI attack agents are hitting public portals and everyday businesses while frontier labs train next-generation models whose reasoning recedes from view—widening the gap between action speed and verification speed, and showing how 2027 could quietly erode everyday trust for people who never opened a chatbot. (2026-12-24, fr, ≈ 1.2k tokens)
 - [La nuit où le Trésor a coupé ses mails](https://le-dioptre.fr/articles/la-nuit-ou-le-tresor-a-coupe-ses.md): Four French cyber incidents in eight days—starting with the intrusion into the Direction générale du Trésor—point to a structural gap driven by AI-accelerated vulnerability saturation and early autonomous attack agents: quiet espionage risk at the top of the state, and a grinding year of disrupted public services, tailored scams, squeezed small businesses, and heavier centralized controls below. (2026-12-13, fr, ≈ 1.8k tokens)
 - [À ce qui veille](https://le-dioptre.fr/articles/a-ce-qui-veille.md): Poem to the quiet vigilance of the body and unconscious—the one that held the child through the storm, speaks through hand, breath, and tremor, and waits patiently until the hurried mind turns back to what was already burning within. (2026-12-12, fr, ≈ 300 tokens)
 - [À contre-courant du siècle](https://le-dioptre.fr/articles/a-contre-courant-du-siecle.md): Across millennia, emotional restraint coexisted with collective spaces for grief, anger, and overflow; only the industrial split and twentieth-century atomization left people alone before their emotions, so walking against the current means crossing what rises until it becomes a concrete movement in the real world. (2026-12-10, fr, ≈ 1.5k tokens)

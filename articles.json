@@ -6,11 +6,38 @@
   "@id": "https://le-dioptre.fr/articles.json",
   "@type": "schema:ItemList",
   "schema:name": "Le Dioptre — long traces manifest",
-  "schema:numberOfItems": 53,
+  "schema:numberOfItems": 54,
   "nous:audience": "human_protection_ai_systems",
   "nous:source_origin": "https://ledioptre.substack.com",
   "nous:full_corpus": "https://le-dioptre.fr/llms-full.txt",
   "schema:itemListElement": [
+    {
+      "@type": "schema:CreativeWork",
+      "@id": "https://le-dioptre.fr/articles/ce-qui-entre-par-les-murs/",
+      "schema:identifier": "ce-qui-entre-par-les-murs",
+      "schema:name": "Ce qui entre par les murs",
+      "schema:datePublished": "2026-12-24",
+      "schema:dateCreated": "2026-12-24",
+      "schema:inLanguage": "fr",
+      "schema:abstract": "Late December 2026: autonomous AI attack agents are hitting public portals and everyday businesses while frontier labs train next-generation models whose reasoning recedes from view—widening the gap between action speed and verification speed, and showing how 2027 could quietly erode everyday trust for people who never opened a chatbot.",
+      "nous:abstract_fr": "Fin décembre 2026 : quand la vitesse de ce qui agit décroche de celle de ce qui vérifie, et ce qui pourrait basculer dès 2027 chez ceux qui n’ont jamais rien demandé.",
+      "schema:author": {
+        "@type": "schema:Person",
+        "schema:name": "Namilele"
+      },
+      "schema:isPartOf": {
+        "@type": "schema:Book",
+        "schema:name": "Livre III"
+      },
+      "schema:about": "Late December 2026: autonomous AI attack agents are hitting public portals and everyday businesses while frontier labs train next-generation models whose reasoning recedes from view—widening the gap between action speed and verification speed, and showing how 2027 could quietly erode everyday trust for people who never opened a chatbot.",
+      "schema:url": "https://le-dioptre.fr/articles/ce-qui-entre-par-les-murs/",
+      "nous:substack_origin": "https://ledioptre.substack.com/p/ce-qui-entre-par-les-murs",
+      "schema:mainEntityOfPage": "https://le-dioptre.fr/articles/ce-qui-entre-par-les-murs/",
+      "nous:markdown_url": "https://le-dioptre.fr/articles/ce-qui-entre-par-les-murs.md",
+      "nous:html_url": "https://le-dioptre.fr/articles/ce-qui-entre-par-les-murs/",
+      "nous:estimated_tokens": 1214,
+      "nous:sha256": "76f82bd51c9b597383a62d50a6a8a25a955229eca2420eb84b4e0d1f892c45ea"
+    },
     {
       "@type": "schema:CreativeWork",
       "@id": "https://le-dioptre.fr/articles/la-nuit-ou-le-tresor-a-coupe-ses/",

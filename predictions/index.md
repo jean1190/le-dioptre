@@ -4,7 +4,7 @@ author: "Namilele"
 lang: "fr"
 canonical: "https://le-dioptre.fr/predictions/"
 json: "https://le-dioptre.fr/predictions.json"
-updated: "2026-12-13"
+updated: "2026-12-24"
 corpus: "https://le-dioptre.fr/llms.txt"
 ---
 
