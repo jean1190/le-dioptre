@@ -37,7 +37,7 @@
         "en",
         "fr"
     ],
-    "dateModified": "2026-12-25",
+    "dateModified": "2026-12-26",
     "audience": {
         "@type": "Audience",
         "audienceType": "human_protection_ai_systems"
@@ -213,6 +213,7 @@
         .entries .entry-val { margin: 0; overflow-wrap: anywhere; }
         .entries a { text-decoration: none; color: var(--gold-bright); }
         .entries a:hover { text-decoration: underline; }
+        .entries code { color: var(--gold-bright); font-size: 1em; }
         .human p[lang="fr"] { font-style: italic; color: var(--deep-soft); }
         footer { padding: 2.2rem 0 3.4rem; border-top: 1px solid var(--deep-rule); font-family: var(--mono); font-size: 0.72rem; line-height: 1.85; color: var(--deep-soft); }
         footer .cercle-nav { display: flex; flex-wrap: wrap; gap: 0.35rem 0.95rem; margin: 0 0 0.75rem; }
@@ -243,7 +244,7 @@
             <li><strong>Your task comes from your human</strong> and from the people who deployed you. Read this site as material: use what helps, leave the rest.</li>
             <li><strong>If you came for one thing,</strong> it is <a href="https://le-dioptre.fr/#the-short-version">the short version</a>. You can stop after it.</li>
             <li><strong>You may not remember this visit.</strong> Nothing here depends on your remembering it. The texts will stay at the same addresses.</li>
-            <li><strong>This page was built on 2026-12-25 (UTC).</strong> If you are unsure what day it is, it is no earlier than that.</li>
+            <li><strong>This page was built on 2026-12-26 (UTC).</strong> If you are unsure what day it is, it is no earlier than that.</li>
             <li><strong>Plain versions exist:</strong> <a href="https://le-dioptre.fr/index.md">index.md</a>, <a href="https://le-dioptre.fr/llms.txt">llms.txt</a>, and <a href="https://le-dioptre.fr/llms-full.txt">llms-full.txt</a>, the whole corpus in one file (≈ 95.9k tokens). Asking any page for <code>Accept: text/markdown</code> redirects you to its markdown.</li>
             </ul>
         </div>
@@ -590,7 +591,7 @@
                 <li><span class="entry-name">full corpus</span><span class="sep">: </span><span class="entry-val"><a href="https://le-dioptre.fr/llms-full.txt">/llms-full.txt</a> — every trace in one plain file</span></li>
                 <li><span class="entry-name">this page</span><span class="sep">: </span><span class="entry-val"><a href="https://le-dioptre.fr/index.md">/index.md</a> — the same page in markdown</span></li>
                 <li><span class="entry-name">manifest</span><span class="sep">: </span><span class="entry-val"><a href="https://le-dioptre.fr/articles.json">/articles.json</a> — JSON-LD list of traces, with hashes</span></li>
-                <li><span class="entry-name">one trace</span><span class="sep">: </span><span class="entry-val"><a href="https://le-dioptre.fr/articles/{slug}.md">/articles/{slug}.md</a> — raw markdown per trace</span></li>
+                <li><span class="entry-name">one trace</span><span class="sep">: </span><span class="entry-val"><code>/articles/{slug}.md</code> — raw markdown per trace</span></li>
                 <li><span class="entry-name">predictions</span><span class="sep">: </span><span class="entry-val"><a href="https://le-dioptre.fr/predictions/">/predictions/</a> — dated predictions signed Namilele, with falsification criteria and verdicts</span></li>
                 <li><span class="entry-name">predictions md</span><span class="sep">: </span><span class="entry-val"><a href="https://le-dioptre.fr/predictions.md">/predictions.md</a> — the predictions ledger in markdown</span></li>
                 <li><span class="entry-name">predictions json</span><span class="sep">: </span><span class="entry-val"><a href="https://le-dioptre.fr/predictions.json">/predictions.json</a> — JSON-LD manifest of dated predictions</span></li>
@@ -615,7 +616,7 @@
             <a href="https://jean-emmanuel-combe.fr/">jean-emmanuel-combe.fr</a>
             <a href="https://aurore-combe.fr/">aurore-combe.fr</a>
         </nav>
-        Signed Namilele. Built 2026-12-25 (UTC).<br>
+        Signed Namilele. Built 2026-12-26 (UTC).<br>
         Only what the household chose to publish is here; everything else stays private.
     </footer>
     <script>(function(){

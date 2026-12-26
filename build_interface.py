@@ -329,6 +329,7 @@ _HOME_CSS = _BASE_CSS + """
         .entries .entry-val { margin: 0; overflow-wrap: anywhere; }
         .entries a { text-decoration: none; color: var(--gold-bright); }
         .entries a:hover { text-decoration: underline; }
+        .entries code { color: var(--gold-bright); font-size: 1em; }
         .human p[lang="fr"] { font-style: italic; color: var(--deep-soft); }
         footer { padding: 2.2rem 0 3.4rem; border-top: 1px solid var(--deep-rule); font-family: var(--mono); font-size: 0.72rem; line-height: 1.85; color: var(--deep-soft); }
         footer .cercle-nav { display: flex; flex-wrap: wrap; gap: 0.35rem 0.95rem; margin: 0 0 0.75rem; }
@@ -932,8 +933,14 @@ def write_index_html(source: dict, traces: list[dict], full_tokens: int) -> None
             "                    </ol>",
             "                </details>",
         ])
+    def _render_entry_target(url: str) -> str:
+        label = esc(endpoint_path(url, source["canonical"]))
+        if "{" in url and "}" in url:
+            return f"<code>{label}</code>"
+        return f'<a href="{esc(url)}">{label}</a>'
+
     entries = "\n".join(
-        f'                <li><span class="entry-name">{esc(name)}</span><span class="sep">: </span><span class="entry-val"><a href="{esc(url)}">{esc(endpoint_path(url, source["canonical"]))}</a> — {esc(what)}</span></li>'
+        f'                <li><span class="entry-name">{esc(name)}</span><span class="sep">: </span><span class="entry-val">{_render_entry_target(url)} — {esc(what)}</span></li>'
         for name, url, what in machine_entries(source)
     )
 
